@@ -6,7 +6,7 @@
 ***
 ## Planejamento
 
-Análise de Risco
+### Análise de Risco
 
 * [👉 Analise Financeira / Viabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Viabilidade)
 * [👉 Analise de Mercado / Aceitabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
