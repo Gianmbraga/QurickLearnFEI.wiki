@@ -1,7 +1,7 @@
 # Quick Learn FEI
 
 ### Sobre nós
-[Quick Learn](https://github.com/Gianmbraga/QurickLearnFEI)
+* [Quick Learn](https://github.com/Gianmbraga/QurickLearnFEI)
 
 
 ## Riscos
