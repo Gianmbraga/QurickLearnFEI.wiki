@@ -1,8 +1,13 @@
 # Quick Learn FEI
 
+***
+
 ### Sobre nós
 * [Quick Learn](https://github.com/Gianmbraga/QurickLearnFEI)
 * [Integrantes](https://github.com/Gianmbraga/QurickLearnFEI/wiki/integrantes)
+
+
+***
 
 ## Análise de Riscos
 * [👉 Analise Financeira / Viabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Viabilidade)
