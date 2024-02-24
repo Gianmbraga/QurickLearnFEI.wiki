@@ -1,12 +1,12 @@
-### Área de Domímio
+### Área de Domínio
 * Aprendizado / Ensino
 
 ***
 
 ### Justificação de Escolha
-* AAAAAAAAAAAA
+* 
 
 ***
 
 ### Pesquisa de Reuso
-* 
+* Reuso de conceito, cliente-servido e MVC
