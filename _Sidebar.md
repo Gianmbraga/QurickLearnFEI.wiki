@@ -10,3 +10,4 @@
 * [👉 Analise de Mercado / Aceitabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
 * [👉 Analise de Riscos / Vulnerabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Vulnerabilidade)
 
+2. Definição de Projeto
