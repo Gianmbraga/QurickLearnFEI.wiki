@@ -13,4 +13,4 @@
 
 * Além disso, para a aplicação do software estaremos utilizando um app e uma versão web para facilitar a acessibilidade da aplicação. Para o uso web, usaremos o modelo de _**Cliente-Servidor**_ para uma conexão e armazenamento de dados do usuário de maneira rápida. Já para o app, usaremos o _**modelo MVC**_ para uma melhor apresentação do app e controle sobre ele.
 
-* Reuso de conceito, cliente-servido e MVC
+* Reuso de Conceito, cliente-servidor e MVC
