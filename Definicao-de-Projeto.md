@@ -9,7 +9,8 @@
 ***
 
 ### Pesquisa de Reuso
-Para a realização deste projeto, estaremos utilizando a técnica de **Reuso de conceito**. O grupo acabou pegando o conceito do DuoLingo e aprimoramos para tornar o aprendizado mais interessante e prático para o usuário. Além das aulas que já conhecemos, teremos jogos na língua escolhida pelo usuário, uma conexão com redes sociais para o usuário ver celebridades internacionais da língua escolhida, notícias na língua escolhida e também seleção de vídeos baseados nos gostos do usuário e uma comunidade a fim de treinar o uso da língua por escrito.
-Além disso, para a aplicação do software estaremos utilizando um app e uma versão web para facilitar a acessibilidade da aplicação. Para o uso web, usaremos o modelo de **Cliente-Servidor** para uma conexão e armazenamento de dados do usuário de maneira rápida. Já para o app, usaremos o **modelo MVC** para uma melhor apresentação do app e controle sobre ele.
+* Para a realização deste projeto, estaremos utilizando a técnica de **Reuso de conceito**. O grupo acabou pegando o conceito do DuoLingo e aprimoramos para tornar o aprendizado mais interessante e prático para o usuário. Além das aulas que já conhecemos, teremos jogos na língua escolhida pelo usuário, uma conexão com redes sociais para o usuário ver celebridades internacionais da língua escolhida, notícias na língua escolhida e também seleção de vídeos baseados nos gostos do usuário e uma comunidade a fim de treinar o uso da língua por escrito.
+
+* Além disso, para a aplicação do software estaremos utilizando um app e uma versão web para facilitar a acessibilidade da aplicação. Para o uso web, usaremos o modelo de _**Cliente-Servidor**_ para uma conexão e armazenamento de dados do usuário de maneira rápida. Já para o app, usaremos o _**modelo MVC**_ para uma melhor apresentação do app e controle sobre ele.
 
 * Reuso de conceito, cliente-servido e MVC
