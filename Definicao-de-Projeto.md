@@ -13,10 +13,9 @@
 
 * Além disso, para a aplicação do software estaremos utilizando um app e uma versão web para facilitar a acessibilidade da aplicação. Para o uso web, usaremos o modelo de _**Cliente-Servidor**_ para uma conexão e armazenamento de dados do usuário de maneira rápida. Já para o app, usaremos o _**modelo MVC**_ para uma melhor apresentação do app e controle sobre ele.
 
-* A arquitetura de microserviços é crucial para sistemas que possuem plataformas web e mobile, devido à sua capacidade de escalabilidade, velocidade de implantação e flexibilidade para atender a um vasto leque de dispositivos e necessidades dos usuários.
-Escalabilidade: A arquitetura de microserviços permite que cada componente do sistema seja escalado independentemente, o que é essencial para lidar com picos de demanda sem afetar todo o sistema. Isso é particularmente importante para aplicações que atendem a uma ampla gama de usuários e dispositivos, como web e mobile, onde as demandas podem variar significativamente 
+* A arquitetura de microserviços é crucial para sistemas que possuem plataformas web e mobile, devido à sua capacidade de escalabilidade, velocidade de implantação e flexibilidade para atender a um vasto leque de dispositivos e necessidades dos usuários. A arquitetura de microserviços permite que cada componente do sistema seja escalado independentemente, o que é essencial para lidar com picos de demanda sem afetar todo o sistema. Isso é particularmente importante para aplicações que atendem a uma ampla gama de usuários e dispositivos, como web e mobile, onde as demandas podem variar significativamente 
 
-* Reuso de Conceito, cliente-servidor e MVC
+* Reuso de Conceito, cliente-servidor, micro-serviços e MVC
 
 ***
 ### Notícia escolhida pelo grupo:
