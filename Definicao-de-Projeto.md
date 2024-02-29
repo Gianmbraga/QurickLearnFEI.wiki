@@ -19,4 +19,5 @@
 
 ***
 ### Notícia escolhida pelo grupo:
-* [Notícia](https://g1.globo.com/educacao/noticia/2012/07/brasil-perde-oportunidades-por-falta-de-dominio-do-ingles-diz-especialista.html)
+* [Notícia de necessidade de aprendizado de inglês](https://g1.globo.com/educacao/noticia/2012/07/brasil-perde-oportunidades-por-falta-de-dominio-do-ingles-diz-especialista.html)
+* [Notícia de Crescimento economico](https://www.globenewswire.com/news-release/2021/03/18/2195339/0/en/Online-Language-Learning-Market-to-Reach-21-2-billion-by-2027-Exclusive-Report-by-Meticulous-Research-Covering-Emerging-Growth-Factors-Latest-Trends-and-Forecasts-and-Pre-and-Post-.html)
