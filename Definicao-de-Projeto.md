@@ -15,7 +15,7 @@
 
 * A arquitetura de microserviços é crucial para sistemas que possuem plataformas web e mobile, devido à sua capacidade de escalabilidade, velocidade de implantação e flexibilidade para atender a um vasto leque de dispositivos e necessidades dos usuários. A arquitetura de microserviços permite que cada componente do sistema seja escalado independentemente, o que é essencial para lidar com picos de demanda sem afetar todo o sistema. Isso é particularmente importante para aplicações que atendem a uma ampla gama de usuários e dispositivos, como web e mobile, onde as demandas podem variar significativamente 
 
-* Reuso de Conceito, cliente-servidor, micro-serviços e MVC
+* Reuso de Conceito, cliente-servidor, microserviços e MVC
 
 ***
 ### Notícia escolhida pelo grupo:
