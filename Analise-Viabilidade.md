@@ -6,5 +6,5 @@ insatisfação quanto aos estudos no aplicativo.
 processo de ensino e aprendizagem em línguas estrangeiras
 ](https://periodicos.ufpe.br/revistas/index.php/cadernoscap/article/download/237659/30727/128718)
 
-- **Empresas de médio e grande porte,** com interesse em aumentar a qualidade dos funcionários e assim aumentar a produtividade. 
+- **Empresas de médio e grande porte,** com interesse em aumentar a qualidade dos funcionários e assim aumentar a produtividade que também pode ser considerado para futura exportação de mão de obra. 
 - **Governos que valorizam o aprendizado de línguas,** como China e Coreia do Sul que valorizam o aprendizado de línguas estrangeiras
