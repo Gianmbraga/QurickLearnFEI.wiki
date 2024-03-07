@@ -1,5 +1,5 @@
 
-![Diagrama AS is drawio](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/faa6e8b0-fd3c-4988-8bf7-284886895070)
+![Diagrama AS is drawio (1)](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/98002a53-0283-4ca9-bc99-77fdbd0f9be7)
 
 ### Melhorias
 
