@@ -8,4 +8,6 @@ processo de ensino e aprendizagem em línguas estrangeiras
 
 - **Empresas de médio e grande porte,** com interesse em aumentar a qualidade dos funcionários e assim aumentar a produtividade que também pode ser considerado para futura exportação de mão de obra. 
   - Fonte: [A Importância do Idioma Estrangeiro nas Empresas](https://pmenews.com.br/todas-edicoes/a-importancia-do-idioma-estrangeiro-nas-empresas/)
-- **Governos que valorizam o aprendizado de línguas,** como China e Coreia do Sul que valorizam o aprendizado de línguas estrangeiras
+- **Governos que valorizam o aprendizado de línguas,** como Brasil, China e Coreia do Sul que valorizam o aprendizado de línguas estrangeiras.
+  - Fonte: [Ministério da Educação](http://portal.mec.gov.br/ultimas-noticias/212-educacao-superior-1690610854/19099-programa-pretende-incentivar-aprendizado-do-idioma-ingles)
+  - Fonte: [Bolsas de graduação na Coreia](https://partiuintercambio.org/bolsas-de-estudo/bolsas-de-graduacao-na-coreia-do-sul-embaixada)
