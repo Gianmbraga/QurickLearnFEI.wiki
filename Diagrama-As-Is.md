@@ -1,1 +1,0 @@
-Diagrama As is
