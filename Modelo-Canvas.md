@@ -1,1 +1,1 @@
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/93c15430-c306-4cc1-9a98-2a763b17d80a)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/3252f947-938e-4ad9-adc5-6417d247acd9)
