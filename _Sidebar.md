@@ -2,7 +2,6 @@
 ***
 ### Sobre nós
 * [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki/QurickLearnFEI)
-* [Integrantes](https://github.com/Gianmbraga/QurickLearnFEI/wiki/integrantes)
 ***
 ## Planejamento
 1. Análise de Riscos
