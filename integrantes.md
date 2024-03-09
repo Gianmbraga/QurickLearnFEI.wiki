@@ -1,4 +1,4 @@
-Gianpietro Malheiros Braga 22.121.054-5
+Gianpietro Malheiros Braga 22.121.054-5 (Gerente)
 
 ***
 
