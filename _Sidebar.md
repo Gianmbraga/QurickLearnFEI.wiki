@@ -1,7 +1,7 @@
 # Quick Learn FEI
 ***
 ### Sobre nós
-* [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki/QurickLearnFEI)
+* [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki)
 ***
 ## Planejamento
 1. Análise de Riscos
