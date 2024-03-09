@@ -1,7 +1,7 @@
 # Quick Learn FEI
 ***
 ### Sobre nós
-* [Quick Learn](https://github.com/Gianmbraga/QurickLearnFEI)](https://github.com/Gianmbraga/QurickLearnFEI/wiki/QurickLearnFEI)
+* [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki/QurickLearnFEI)
 * [Integrantes](https://github.com/Gianmbraga/QurickLearnFEI/wiki/integrantes)
 ***
 ## Planejamento
