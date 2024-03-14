@@ -6,7 +6,7 @@
 * Na etapa de "Dúvida sobre o conteúdo" o nosso app irá fornecer traduções / sugestões de traduções
 * Melhoria no Cadastro e Login para o usuário
 * Se a pergunta do aluno for muito especifica, irá notificar o fornecedor do conteúdo para ele responder ao aluno
-* melhoria na filtragem de conteúdo, como por exemplo as notícias
+* Melhoria na filtragem de conteúdo, como por exemplo as notícias
 
 
 ### Diagrama To Be dúvidas
