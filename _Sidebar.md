@@ -13,4 +13,5 @@
 * [Definição de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
 * [Diagrama As Is](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Diagrama-As-Is)
 * [Modelo Canvas](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
+* [Requisitos não funcionais](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Requisitos-n%C3%A3o-funcionais)
 
