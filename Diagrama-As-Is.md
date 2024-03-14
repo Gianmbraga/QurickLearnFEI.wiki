@@ -13,3 +13,6 @@
 
 ### Diagrama Cadastro
 ![DiagramaCadastro](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/62386a36-4442-42f6-8362-e767e399666f)
+
+### Diagrama Notícias
+![DiagramaNotícias](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/85fdcbdd-e98b-4888-ab8f-ac707b988881)
