@@ -11,8 +11,8 @@
 ### Diagrama To Be dúvidas
 ![diagramaDuvidas](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/613e7c0d-4206-4798-81ca-bdb8ad47b33e)
 
-### Diagrama Cadastro
+### Diagrama To Be Cadastro
 ![DiagramaCadastro](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/62386a36-4442-42f6-8362-e767e399666f)
 
-### Diagrama Notícias
+### Diagrama To Be Notícias
 ![DiagramaNotícias](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/85fdcbdd-e98b-4888-ab8f-ac707b988881)
