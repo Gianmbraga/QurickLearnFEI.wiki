@@ -6,3 +6,7 @@
 * Na etapa de "Dúvida sobre o conteúdo" o nosso app irá fornecer traduções / sugestões de traduções
 * Quando o fornecedor for escolher o conteúdo para fornecer, o nosso app já irá filtrar isso para o usuário
 * Se a pergunta do aluno for muito especifica, irá notificar o fornecedor do conteúdo para ele responder ao aluno
+
+
+### Diagrama To Be dúvidas
+![diagramaDuvidas](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/613e7c0d-4206-4798-81ca-bdb8ad47b33e)
