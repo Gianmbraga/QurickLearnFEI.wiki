@@ -15,6 +15,8 @@ Em resumo, a aceitabilidade do QuickLearn parece ser promissora, com sua ênfase
 
 ***
 
+# Análise Financeira / Viabilidade
+
 Em nossas análises entramos em um consenso em que os investidores descritos neste documento tem o potencial de alavancar o projeto, sendo eles: 
 - **Instituições Educacionais,** sendo elas Escolas e Faculdades com o principal objetivo sendo pedagógico. 
 Utilizamos o artigo em que foi utilizado o aplicativo Duolingo como ferramenta didática (Citado em Fonte). Foram feitos 2 Grupos, O Grupo “A”, composto por 12 voluntários, com nível de espanhol básico e O Grupo “B”, composto por 12 voluntários com nível de espanhol intermediário ou avançado. Os resultados apontaram que para o grupo A, 11 de 12 gostaram do aplicativo e para o grupo B não demonstraram nenhum grau de
