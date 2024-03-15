@@ -1,5 +1,7 @@
 ## Tirar Dúvidas e Traduções
 
+![DiagramaCasosDuvida](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/f7256c9a-9ff0-403b-a47d-242bdbfd3dcc)
+
 Fluxo Principal:
 O usuário acessa a seção de "Tirar Dúvidas e Traduções".
 O sistema exibe um campo de texto onde o usuário pode digitar sua dúvida ou frase para tradução.
