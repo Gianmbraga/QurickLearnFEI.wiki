@@ -9,17 +9,7 @@ Fluxo Alternativo: N/A
 Pré-condições: O usuário está logado no sistema.
 Pós-condições: O usuário recebe uma resposta para sua dúvida ou tradução.
 
-## Cadastro
 
-Fluxo Principal:
-O usuário acessa a opção de "Cadastro" na tela inicial.
-O sistema exibe um formulário de registro.
-O usuário preenche o formulário com seus dados pessoais, como nome, e-mail e senha.
-O usuário envia o formulário.
-O sistema valida os dados e cria uma conta para o usuário.
-Fluxo Alternativo: N/A
-Pré-condições: N/A
-Pós-condições: O usuário possui uma conta registrada no sistema.
 
 ## Explorar Notícias
 
