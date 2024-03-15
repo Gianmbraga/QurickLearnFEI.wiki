@@ -32,7 +32,7 @@ processo de ensino e aprendizagem em línguas estrangeiras
   - Fonte: [Bolsas de graduação na Coreia](https://partiuintercambio.org/bolsas-de-estudo/bolsas-de-graduacao-na-coreia-do-sul-embaixada)
 
 ***
-# Análise de Riscos
+# Análise de Riscos / Vulnerabilidade
 
 Na analise de Vulnerabildiade os tópicos quem mais ficam evidentes para esse tipo de trabalho seriam:
 
