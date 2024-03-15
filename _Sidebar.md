@@ -3,13 +3,10 @@
 ### Sobre nós
 * [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki)
 ***
-## Planejamento
-1. Análise de Riscos
-* [ Analise Financeira / Viabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Viabilidade)
+
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
-* [ Analise de Riscos / Vulnerabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Vulnerabilidade)
 * [📈 Conteúdo de gestão de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
-***
+
 ## Definição de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
 * [📚 Conteúdo de Modelo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Diagrama-As-Is)
