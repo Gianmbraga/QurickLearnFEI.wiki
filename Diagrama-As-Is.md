@@ -53,3 +53,55 @@ Nome: Consumir o conteúdo<br>
 Dados de Entrada: palavra traduzida<br>
 Detalhamento: usuário visualiza a resposta com a tradução correta ou notificação de resposta do fornecedor<br>
 Dados de Saída: palavra traduzida
+
+
+
+***
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/1aeec35d-b38d-47d6-8467-946ae36af921)
+
+## Detalhamento de Tarefas
+
+
+***
+
+Tarefa 1 <br>
+Nome: Escolher a língua e o tema<br>
+Dados de Entrada: Língua e tema<br>
+Detalhamento: o Aluno irá escolhe a língua e o tema que deseja da notícia<br>
+Dados de Saída: Língua e tema<br>
+
+***
+Tarefa 2<br>
+Nome: Filtra a escolha de conteúdo<br>
+Dados de Entrada: Língua e tema<br>
+Detalhamento: Filtra as noticias disponíveis<br>
+Dados de Saída: Língua e tema<br>
+
+***
+Tarefa 3<br>
+Nome: Envia Escolha do Usuário<br>
+Dados de Entrada: Língua e tema<br>
+Detalhamento: envia a escolha filtrada para o fornecedor<br>
+Dados de Saída: Língua e tema<br>
+
+***
+
+Tarefa 4<br>
+Nome: Fornecer conteúdo baseado na escolha do usuário<br>
+Dados de Entrada: Língua e tema<br>
+Detalhamento: fornece o conteúdo para o usuário com base em suas preferencias<br>
+Dados de Saída: lista de notícias<br>
+
+***
+Tarefa 5<br>
+Nome: Filtrar notícias mais relevantes<br>
+Dados de Entrada: lista de noticias<br>
+Detalhamento: com base nas escolhas do usuário, a aplicação irá filtrar as notícias<br>
+Dados de Saída: lista de notícias filtradas<br>
+
+***
+Tarefa 6<br>
+Nome: Receber as Notícias Filtradas<br>
+Dados de Entrada: lista de notícias filtradas<br>
+Detalhamento: Recebe as notícias filtradas e as exibe para o usuário<br>
+Dados de Saída: N/A
