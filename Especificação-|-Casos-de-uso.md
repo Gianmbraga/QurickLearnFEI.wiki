@@ -1,6 +1,6 @@
 ## Tirar Dúvidas e Traduções
 
-![DiagramaCasosDuvida](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/f7256c9a-9ff0-403b-a47d-242bdbfd3dcc)
+![esquema1](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/fc9b467f-d7e4-4036-b97a-b5072c8324f5)
 
 Fluxo Principal:
 O usuário acessa a seção de "Tirar Dúvidas e Traduções".
