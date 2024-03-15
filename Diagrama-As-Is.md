@@ -57,6 +57,8 @@ Dados de Saída: palavra traduzida
 
 
 ***
+
+### Diagrama To Be filtragem de conteúdo / notícias
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/1aeec35d-b38d-47d6-8467-946ae36af921)
 
 ## Detalhamento de Tarefas
