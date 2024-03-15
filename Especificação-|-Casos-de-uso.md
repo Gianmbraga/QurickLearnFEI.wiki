@@ -13,7 +13,9 @@ Pós-condições: O usuário recebe uma resposta para sua dúvida ou tradução.
 
 
 
-## Explorar Notícias
+## Explorar Notícias e conteúdo
+
+![FIltros](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/27138c16-3894-4ad3-8282-d566e9dfe528)
 
 Fluxo Principal:
 O usuário acessa a seção de "Notícias".
