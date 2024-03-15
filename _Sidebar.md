@@ -4,7 +4,7 @@
 * [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki)
 ***
 
-* [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
+* [📜 Analise de Riscos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
 * [📈 Conteúdo de gestão de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
 
 ## Definição de Projeto
