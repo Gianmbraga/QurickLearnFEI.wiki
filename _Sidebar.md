@@ -8,7 +8,7 @@
 * [ Analise Financeira / Viabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Viabilidade)
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
 * [ Analise de Riscos / Vulnerabilidade](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Vulnerabilidade)
-* [📈 Modelo Canvas](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
+* [📈 Conteúdo de gestão de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
 ***
 ## Definição de Projeto
 * [Definição de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
