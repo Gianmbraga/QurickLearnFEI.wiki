@@ -3,24 +3,26 @@
 # Itens de Configuração (ICS)
 ## **Modelo de Cliente-Servidor para Aplicação Web**
 
-Autor: Equipe de Desenvolvimento<br>
-Objetivo: Definir a arquitetura de software para a versão web do QuickLearn, utilizando o modelo Cliente-Servidor para garantir uma conexão eficiente e rápida entre o cliente (usuário) e o servidor onde os dados são armazenados.<br>
-Descrição das alterações: Implementação do modelo Cliente-Servidor na aplicação web, permitindo a comunicação e o armazenamento de dados de forma eficaz.<br>
-Responsável pela revisão: Líder de Desenvolvimento Web<br>
+* Autor: Equipe de Desenvolvimento<br>
+* Objetivo: Definir a arquitetura de software para a versão web do QuickLearn, utilizando o modelo Cliente-Servidor para garantir uma conexão eficiente e rápida entre o cliente (usuário) e o servidor onde os dados são armazenados.<br>
+* Descrição das alterações: Implementação do modelo Cliente-Servidor na aplicação web, permitindo a comunicação e o armazenamento de dados de forma eficaz.<br>
+* Responsável pela revisão: Líder de Desenvolvimento Web<br>
 
 ## **Modelo MVC para Aplicação Móvel**
 
-Autor: Equipe de Desenvolvimento<br>
-Objetivo: Estabelecer a estrutura de organização do código-fonte para a aplicação móvel do QuickLearn, utilizando o padrão MVC (Model-View-Controller) para separar a lógica de negócio, a apresentação e o controle da aplicação.<br>
-Descrição das alterações: Adoção do modelo MVC na codificação do aplicativo móvel, proporcionando uma melhor organização do código e facilitando futuras atualizações e manutenções.<br>
-Responsável pela revisão: Líder de Desenvolvimento Mobile<br>
+* Autor: Equipe de Desenvolvimento<br>
+* Objetivo: Estabelecer a estrutura de organização do código-fonte para a aplicação móvel do QuickLearn, utilizando o padrão MVC (Model-View-Controller) para separar a lógica de negócio, a apresentação e o controle da aplicação.<br>
+* Descrição das alterações: Adoção do modelo MVC na codificação do aplicativo móvel, proporcionando uma melhor organização do código e facilitando futuras atualizações e manutenções.<br>
+* Responsável pela revisão: Líder de Desenvolvimento Mobile<br>
 
 ## **Recursos Interativos para Engajamento do Usuário**
 
-Autor: Equipe de Desenvolvimento<br>
-Objetivo: Integrar recursos interativos, como jogos, interação social e conteúdo personalizado, para tornar a experiência de aprendizado do QuickLearn mais envolvente e dinâmica.<br>
-Descrição das alterações: Desenvolvimento e implementação de recursos interativos na plataforma, visando aumentar o engajamento do usuário durante o processo de aprendizado de idiomas.<br>
-Responsável pela revisão: Líder de Design e Conteúdo
+* Autor: Equipe de Desenvolvimento<br>
+* Objetivo: Integrar recursos interativos, como jogos, interação social e conteúdo personalizado, para tornar a experiência de aprendizado do QuickLearn mais envolvente e dinâmica.<br>
+* Descrição das alterações: Desenvolvimento e implementação de recursos interativos na plataforma, visando aumentar o engajamento do usuário durante o processo de aprendizado de idiomas.<br>
+* Responsável pela revisão: Líder de Design e Conteúdo
+
+
 # Sistema de Gestão de Configuração
 # Controle de Alterações
 * O controle de alterações está sendo realizada pelo GitHub para manter um histórico caso algo de errado e termos um Backup caso o pior cenário ocorra, fomos fazendo tudo de maneira também manual no DrawIO para gerar os gráficos e fluxos de maneira geral.
