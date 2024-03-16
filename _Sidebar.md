@@ -3,12 +3,12 @@
 ### Sobre nós
 * [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki)
 ***
-
+### Temporários
 * [📜 Analise de Riscos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
-* [📈 Conteúdo de gestão de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
 
 ## Definição de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
+* [📈 Conteúdo de gestão de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
 * [📚 Conteúdo de Modelo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Diagrama-As-Is)
 * [💼 Conteúdo de Negócio](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conteudo-de-Neg%C3%B3cio)
 * [🗃️ Conteúdo de VeV](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conte%C3%BAdo-de-V-e-V)
