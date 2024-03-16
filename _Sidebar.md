@@ -10,4 +10,5 @@
 ## Definição de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
 * [📚 Conteúdo de Modelo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Diagrama-As-Is)
+* [💼 Conteúdo de Negócio](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conteudo-de-Neg%C3%B3cio)
 * [📂 Documentos / Requisitos não funcionais](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Requisitos-n%C3%A3o-funcionais)
