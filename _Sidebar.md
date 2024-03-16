@@ -4,6 +4,7 @@
 * [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki)
 ***
 ### Temporários
+Aqui ficam os arquivos ainda a serem definidos ou em andamento
 * [📜 Analise de Riscos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
 
 ## Definições de Projeto
