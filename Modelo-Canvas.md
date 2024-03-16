@@ -32,8 +32,8 @@ Utilizamos o GitHub como nossa plataforma de versionamento de código, permitind
 
 ## Controle de Versão
 
-O controle de versão é uma prática essencial em nosso projeto de desenvolvimento de software. Utilizamos o GitHub como nossa plataforma principal para hospedar nosso código-fonte e gerenciar todas as alterações feitas ao longo do tempo.
+* O controle de versão é uma prática essencial em nosso projeto de desenvolvimento de software. Utilizamos o GitHub como nossa plataforma principal para hospedar nosso código-fonte e gerenciar todas as alterações feitas ao longo do tempo.
 
-Para nós, atualizações no controle de versão significam registrar e documentar cuidadosamente cada mudança que fazemos no código. Isso inclui adicionar novos recursos, corrigir bugs, melhorar o desempenho e muito mais. Cada vez que fazemos uma atualização, criamos uma nova versão que é armazenada no GitHub, permitindo que nossa equipe acompanhe o histórico completo de alterações.
+* Para nós, atualizações no controle de versão significam registrar e documentar cuidadosamente cada mudança que fazemos no código. Isso inclui adicionar novos recursos, corrigir bugs, melhorar o desempenho e muito mais. Cada vez que fazemos uma atualização, criamos uma nova versão que é armazenada no GitHub, permitindo que nossa equipe acompanhe o histórico completo de alterações.
 
-Além disso, o controle de versão no GitHub facilita nossa revisão de código. Podemos colaborar de forma eficiente, fornecer feedback e garantir que a qualidade do nosso código seja mantida antes de ser incorporado à base principal.
+* Além disso, o controle de versão no GitHub facilita nossa revisão de código. Podemos colaborar de forma eficiente, fornecer feedback e garantir que a qualidade do nosso código seja mantida antes de ser incorporado à base principal.
