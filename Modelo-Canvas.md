@@ -8,7 +8,7 @@
 * Autor: Equipe de Desenvolvimento<br>
 * Objetivo: Definir a arquitetura de software para a versão web do QuickLearn, utilizando o modelo Cliente-Servidor para garantir uma conexão eficiente e rápida entre o cliente (usuário) e o servidor onde os dados são armazenados.<br>
 * Descrição das alterações: Implementação do modelo Cliente-Servidor na aplicação web, permitindo a comunicação e o armazenamento de dados de forma eficaz.<br>
-* Responsável pela revisão: Líder de Desenvolvimento Web<br>
+* Responsável pela revisão: Gerente<br>
 
 ## **Modelo MVC para Aplicação Móvel**
 
