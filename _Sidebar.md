@@ -11,5 +11,5 @@
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
 * [📚 Conteúdo de Modelo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Diagrama-As-Is)
 * [💼 Conteúdo de Negócio](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conteudo-de-Neg%C3%B3cio)
-* [🗃️ Conteúdo de VeV](Casos de Teste Resultados de Teste Métricas de Qualidade)
+* [🗃️ Conteúdo de VeV](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conte%C3%BAdo-de-V-e-V)
 * [📂 Documentos / Requisitos não funcionais](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Requisitos-n%C3%A3o-funcionais)
