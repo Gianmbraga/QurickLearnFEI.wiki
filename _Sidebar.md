@@ -6,7 +6,7 @@
 ### Temporários
 * [📜 Analise de Riscos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Analise-Aceitabilidade)
 
-## Definição de Projeto
+## Definições de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
 * [📈 Conteúdo de gestão de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
 * [📚 Conteúdo de Modelo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Diagrama-As-Is)
