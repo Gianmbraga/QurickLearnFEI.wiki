@@ -15,14 +15,14 @@
 * Autor: Equipe de Desenvolvimento<br>
 * Objetivo: Estabelecer a estrutura de organização do código-fonte para a aplicação móvel do QuickLearn, utilizando o padrão MVC (Model-View-Controller) para separar a lógica de negócio, a apresentação e o controle da aplicação.<br>
 * Descrição das alterações: Adoção do modelo MVC na codificação do aplicativo móvel, proporcionando uma melhor organização do código e facilitando futuras atualizações e manutenções.<br>
-* Responsável pela revisão: Líder de Desenvolvimento Mobile<br>
+* Responsável pela revisão: Gerente<br>
 
 ## **Recursos Interativos para Engajamento do Usuário**
 
 * Autor: Equipe de Desenvolvimento<br>
 * Objetivo: Integrar recursos interativos, como jogos, interação social e conteúdo personalizado, para tornar a experiência de aprendizado do QuickLearn mais envolvente e dinâmica.<br>
 * Descrição das alterações: Desenvolvimento e implementação de recursos interativos na plataforma, visando aumentar o engajamento do usuário durante o processo de aprendizado de idiomas.<br>
-* Responsável pela revisão: Líder de Design e Conteúdo
+* Responsável pela revisão: Gerente
 
 # Controle de Alterações
 * O controle de alterações está sendo realizada pelo GitHub para manter um histórico caso algo de errado e termos um Backup caso o pior cenário ocorra, fomos fazendo tudo de maneira também manual no DrawIO para gerar os gráficos e fluxos de maneira geral.
