@@ -2,6 +2,5 @@
 
 # Itens de Configuração (ICS)
 # Sistema de Gestão de Configuração
-# Basilines
 # Controle de Alterações
 # Controle de Versão
