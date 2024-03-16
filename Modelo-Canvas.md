@@ -1,5 +1,7 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/bb2594aa-7626-44cf-87f7-2a00491d43c2)
 
+***
+
 # Itens de Configuração (ICS)
 ## **Modelo de Cliente-Servidor para Aplicação Web**
 
