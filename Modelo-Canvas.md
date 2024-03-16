@@ -26,11 +26,11 @@
 
 
 # Sistema de Gestão de Configuração
-# Controle de Alterações
+## Controle de Alterações
 * O controle de alterações está sendo realizada pelo GitHub para manter um histórico caso algo de errado e termos um Backup caso o pior cenário ocorra, fomos fazendo tudo de maneira também manual no DrawIO para gerar os gráficos e fluxos de maneira geral.
 Utilizamos o GitHub como nossa plataforma de versionamento de código, permitindo que a equipe colabore de forma eficiente no desenvolvimento de software. Além de controlar as versões do código-fonte, o GitHub oferece recursos como issues, pull requests e revisões de código para facilitar o desenvolvimento colaborativo. O Canva é utilizado para a organização visual de conceitos, fluxos de trabalho e brainstorming. Ele nos ajuda a criar diagramas dentro do DrawIO e outros recursos visuais que auxiliam na compreensão e alinhamento de ideias entre os membros da equipe.
 
-# Controle de Versão
+## Controle de Versão
 
 O controle de versão é uma prática essencial em nosso projeto de desenvolvimento de software. Utilizamos o GitHub como nossa plataforma principal para hospedar nosso código-fonte e gerenciar todas as alterações feitas ao longo do tempo.
 
