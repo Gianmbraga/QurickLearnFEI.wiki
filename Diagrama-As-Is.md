@@ -164,22 +164,49 @@ Dados de Saída: N/A
 
 ![Filtros2](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7e6e54b6-0474-48f6-8094-c9a4689f90c7)
 
-Caso de Uso: Visualizar Notícias
+# Caso de Uso: Visualizar Notícias
+### Escolher Língua e Tema das Notícias
 
-* Função: Permitir que os usuários visualizem e leiam notícias na aplicação.
+* Função: Permitir que os usuários escolham a língua e o tema das notícias que desejam visualizar na aplicação.
 * Atores: Aluno, Sistema
 * Prioridade: Alta
 * Pré-condição: O usuário está autenticado no sistema.
-* Pós-condição: O usuário lê a notícia selecionada e pode interagir com ela conforme desejado.
+* Pós-condição: As preferências de língua e tema do usuário são registradas no sistema.
+* Fluxo Principal:
+
+1. O usuário acessa a seção de "Configurações" ou "Preferências" na aplicação.
+2. O sistema exibe opções para selecionar a língua desejada das notícias.
+3. O usuário seleciona a língua desejada entre as opções fornecidas.
+4. O sistema exibe opções para selecionar o tema desejado das notícias.
+5. O usuário seleciona o tema desejado entre as opções fornecidas.
+6. O sistema registra as escolhas de língua e tema do usuário.
+
+### Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário
+
+* Função: Permitir que o fornecedor insira conteúdo de notícias com base nas escolhas de língua e tema dos usuários.
+* Atores: Fornecedor, Sistema
+* Prioridade: Alta
+* Pré-condição: O fornecedor está autenticado no sistema.
+* Pós-condição: O conteúdo de notícias é inserido no sistema e disponibilizado aos usuários com base em suas preferências.
+* Fluxo Principal:
+
+1. O fornecedor acessa a seção de "Inserir Conteúdo" ou "Gerenciar Notícias" na aplicação.
+2. O sistema exibe opções para selecionar a língua e o tema do conteúdo da notícia a ser inserido.
+3. O fornecedor seleciona a língua e o tema adequados para o conteúdo da notícia.
+4. O fornecedor insere o conteúdo da notícia relacionado à língua e ao tema selecionados.
+5. O sistema registra o conteúdo da notícia e o disponibiliza aos usuários com base em suas preferências.
+
+### Usuário Receber Notícias Filtradas
+
+* Função: Permitir que os usuários recebam notícias filtradas com base em suas escolhas de língua e tema.
+* Atores: Aluno, Sistema
+* Prioridade: Alta
+* Pré-condição: O usuário está autenticado no sistema e suas preferências de língua e tema estão registradas.
+* Pós-condição: O usuário recebe notícias filtradas de acordo com suas preferências.
 * Fluxo Principal:
 
 1. O usuário acessa a seção de "Notícias" na aplicação.
-2. O sistema exibe uma lista de notícias atualizadas no idioma selecionado pelo usuário.
-3. O usuário examina a lista de notícias disponíveis.
-4. O usuário seleciona uma notícia específica da lista para ler.
-5. O sistema exibe o conteúdo completo da notícia selecionada para o usuário.
-6. O usuário lê a notícia selecionada.
-
-* Fluxo Secundário:
-
-N/A (Não há fluxo secundário identificado para este caso de uso).
+2. O sistema identifica as preferências de língua e tema do usuário com base nas escolhas anteriores.
+3. O sistema filtra as notícias disponíveis de acordo com as preferências do usuário.
+4. O sistema exibe a lista de notícias filtradas para o usuário.
+5. O usuário pode ler as notícias filtradas e interagir com elas conforme desejado.
