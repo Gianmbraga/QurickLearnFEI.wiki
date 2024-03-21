@@ -115,7 +115,7 @@ Dados de Saída: N/A
 # Especificação de Casos de Uso
 ## Tirar Dúvidas e Traduções
 
-![esquema1](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/fc9b467f-d7e4-4036-b97a-b5072c8324f5)
+![Diagrama AS is drawio](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/948d0f7d-37e8-488d-9980-b59cc870d294)
 
 Caso de Uso: Tirar Dúvidas e Traduções
 
