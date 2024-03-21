@@ -181,6 +181,10 @@ Dados de Saída: N/A
 5. O usuário seleciona o tema desejado entre as opções fornecidas.
 6. O sistema registra as escolhas de língua e tema do usuário.
 
+* Fluxo Secundário:
+
+1. N/A (Não há fluxo secundário identificado para este caso de uso).
+
 ### Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário
 
 * Função: Permitir que o fornecedor insira conteúdo de notícias com base nas escolhas de língua e tema dos usuários.
@@ -196,6 +200,10 @@ Dados de Saída: N/A
 4. O fornecedor insere o conteúdo da notícia relacionado à língua e ao tema selecionados.
 5. O sistema registra o conteúdo da notícia e o disponibiliza aos usuários com base em suas preferências.
 
+* Fluxo Secundário:
+
+1. N/A (Não há fluxo secundário identificado para este caso de uso).
+
 ### Usuário Receber Notícias Filtradas
 
 * Função: Permitir que os usuários recebam notícias filtradas com base em suas escolhas de língua e tema.
@@ -210,3 +218,7 @@ Dados de Saída: N/A
 3. O sistema filtra as notícias disponíveis de acordo com as preferências do usuário.
 4. O sistema exibe a lista de notícias filtradas para o usuário.
 5. O usuário pode ler as notícias filtradas e interagir com elas conforme desejado.
+
+* Fluxo Secundário:
+
+1. N/A (Não há fluxo secundário identificado para este caso de uso).
