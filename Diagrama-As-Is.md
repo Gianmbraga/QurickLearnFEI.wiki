@@ -117,7 +117,7 @@ Dados de Saída: N/A
 
 ![Diagrama AS is drawio](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/948d0f7d-37e8-488d-9980-b59cc870d294)
 
-## Caso de Uso: 
+## Casos de Uso: 
 
 ### 1) Tirar Dúvidas e Traduções
 
@@ -158,7 +158,7 @@ Dados de Saída: N/A
 
 * Fluxo Secundário:
 
-N/A (Não há fluxo secundário identificado para este caso de uso).
+1. N/A (Não há fluxo secundário identificado para este caso de uso).
 
 ## Explorar Notícias e conteúdo
 
