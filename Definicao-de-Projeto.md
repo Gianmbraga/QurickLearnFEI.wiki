@@ -25,6 +25,7 @@
 
 
 ***
+# Análise de riscos e de projeto
 
 Ao considerar a aceitabilidade do aplicativo QuickLearn, é importante avaliar como os usuários potenciais responderão ao conceito e à implementação da plataforma de aprendizado de idiomas. Vamos explorar os aspectos-chave, analisando as outras analises temos:
 
