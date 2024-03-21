@@ -117,7 +117,9 @@ Dados de Saída: N/A
 
 ![Diagrama AS is drawio](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/948d0f7d-37e8-488d-9980-b59cc870d294)
 
-Caso de Uso: Tirar Dúvidas e Traduções
+## Caso de Uso: 
+
+### 1) Tirar Dúvidas e Traduções
 
 * Função: Permitir que os usuários tirem dúvidas sobre uma aula ou obtenham traduções de palavras ou frases.
 * Atores: Aluno, Sistema
@@ -130,15 +132,33 @@ Caso de Uso: Tirar Dúvidas e Traduções
 2. O sistema exibe um campo de texto onde o usuário pode inserir sua dúvida ou frase para tradução.
 3. O usuário insere sua dúvida ou frase no campo de texto.
 4. O sistema processa a entrada do usuário.
-5. Se a dúvida puder ser respondida automaticamente (por exemplo, por meio de tradução), o sistema fornece uma resposta.
-6. Se a dúvida não puder ser respondida automaticamente, o sistema permite que outros usuários da comunidade respondam.
-7. O usuário recebe uma resposta para sua dúvida ou tradução, se possível.
+5. O sistema envia a dúvida ao fornecedor
+6. O fornecedor / comunidade responde a dúvida
+7. O sistema processa a entrada do fornecedor /comunidade e envia para o usuário
+
+* Fluxo Secundário:
+
+4.1. O sistema fornece uma resposta rápida como sugestão de tradução
+4.2. O usuário recebe a tradução e verifica se é plausível, se não retorna ao fluxo pricipal
+
+
+### 2) Esclarecer Dúvida sobre o conteúdo
+
+* Função: Forncedor responder as dúvidas em relação o conteúdo fornecido
+* Atores: Sistema, Fornecedor
+* Prioridade: Alta
+* Pré-condição: O sistema está com a dúvida do usuário 
+* Pós-condição: O usuário recebe uma resposta para sua dúvida ou tradução
+* Fluxo Principal:
+
+1. O Sistema envia a dúvida para o fornecedor
+2. O fornecedor esclarece a dúvida em relação ao conteúdo para o sistema
+3. O sistema processa a mensagem do fornecedor e a envia para o usuário
+4. O usuário recebe a resposta do sistema
 
 * Fluxo Secundário:
 
 N/A (Não há fluxo secundário identificado para este caso de uso).
-
-
 
 ## Explorar Notícias e conteúdo
 
