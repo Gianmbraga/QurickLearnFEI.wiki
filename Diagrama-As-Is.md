@@ -117,14 +117,26 @@ Dados de Saída: N/A
 
 ![esquema1](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/fc9b467f-d7e4-4036-b97a-b5072c8324f5)
 
-Fluxo Principal:
-O usuário acessa a seção de "Tirar Dúvidas e Traduções".
-O sistema exibe um campo de texto onde o usuário pode digitar sua dúvida ou frase para tradução.
-O usuário insere sua dúvida ou frase.
-O sistema fornece uma tradução ou resposta à dúvida, se possível, e/ou permite que outros usuários da comunidade respondam.
-Fluxo Alternativo: N/A
-Pré-condições: O usuário está logado no sistema.
-Pós-condições: O usuário recebe uma resposta para sua dúvida ou tradução.
+Caso de Uso: Tirar Dúvidas e Traduções
+
+* Função: Permitir que os usuários tirem dúvidas sobre uma aula ou obtenham traduções de palavras ou frases.
+* Atores: Aluno, Sistema
+* Prioridade: Alta
+* Pré-condição: O usuário está autenticado no sistema.
+* Pós-condição: O usuário recebe uma resposta para sua dúvida ou tradução, se possível.
+* Fluxo Principal:
+
+1. O usuário acessa a seção de "Tirar Dúvidas e Traduções" na aplicação.
+2. O sistema exibe um campo de texto onde o usuário pode inserir sua dúvida ou frase para tradução.
+3. O usuário insere sua dúvida ou frase no campo de texto.
+4. O sistema processa a entrada do usuário.
+5. Se a dúvida puder ser respondida automaticamente (por exemplo, por meio de tradução), o sistema fornece uma resposta.
+6. Se a dúvida não puder ser respondida automaticamente, o sistema permite que outros usuários da comunidade respondam.
+7. O usuário recebe uma resposta para sua dúvida ou tradução, se possível.
+
+* Fluxo Secundário:
+
+N/A (Não há fluxo secundário identificado para este caso de uso).
 
 
 
@@ -132,11 +144,22 @@ Pós-condições: O usuário recebe uma resposta para sua dúvida ou tradução.
 
 ![Filtros2](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7e6e54b6-0474-48f6-8094-c9a4689f90c7)
 
-Fluxo Principal:
-O usuário acessa a seção de "Notícias".
-O sistema exibe uma lista de notícias atualizadas no idioma selecionado pelo usuário.
-O usuário seleciona uma notícia para ler.
-O sistema exibe o conteúdo completo da notícia selecionada.
-Fluxo Alternativo: N/A
-Pré-condições: O usuário está logado no sistema.
-Pós-condições: O usuário lê a notícia selecionada e pode interagir com ela conforme desejado.
+Caso de Uso: Visualizar Notícias
+
+* Função: Permitir que os usuários visualizem e leiam notícias na aplicação.
+* Atores: Aluno, Sistema
+* Prioridade: Alta
+* Pré-condição: O usuário está autenticado no sistema.
+* Pós-condição: O usuário lê a notícia selecionada e pode interagir com ela conforme desejado.
+* Fluxo Principal:
+
+1. O usuário acessa a seção de "Notícias" na aplicação.
+2. O sistema exibe uma lista de notícias atualizadas no idioma selecionado pelo usuário.
+3. O usuário examina a lista de notícias disponíveis.
+4. O usuário seleciona uma notícia específica da lista para ler.
+5. O sistema exibe o conteúdo completo da notícia selecionada para o usuário.
+6. O usuário lê a notícia selecionada.
+
+* Fluxo Secundário:
+
+N/A (Não há fluxo secundário identificado para este caso de uso).
