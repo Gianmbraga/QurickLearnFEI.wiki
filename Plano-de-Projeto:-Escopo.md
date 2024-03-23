@@ -60,9 +60,9 @@
 
 # 3. Definir o escopo inicial do projeto: backlog do produto:
 
-ID | Descrição da História
-H1 | Tirar Dúvidas e Traduções
-H2 | Esclarecer Dúvida sobre o Conteúdo
-H3 | Escolher Língua e Tema das Notícias
-H4 | Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário
+ID | Descrição da História<br>
+H1 | Tirar Dúvidas e Traduções<br>
+H2 | Esclarecer Dúvida sobre o Conteúdo<br>
+H3 | Escolher Língua e Tema das Notícias<br>
+H4 | Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário<br>
 H5 | Usuário Receber Notícias Filtradas
