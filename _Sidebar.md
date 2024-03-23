@@ -6,7 +6,7 @@
 ### Temporários
 Aqui ficam os arquivos ainda a serem definidos ou em andamento
 
-[temporario](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Requisitos-n%C3%A3o-funcionais)
+[Plano de Projeto: Escopo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Plano-de-Projeto:-Escopo)
 
 ## Definições de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
