@@ -6,6 +6,8 @@
 ### Temporários
 Aqui ficam os arquivos ainda a serem definidos ou em andamento
 
+[temporario](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Requisitos-n%C3%A3o-funcionais)
+
 ## Definições de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
 * [📈 Conteúdo de gestão de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Modelo-Canvas)
