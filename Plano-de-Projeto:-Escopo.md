@@ -25,7 +25,7 @@
 ### H7: Resposta Rápida às Dúvidas
 * Como usuário, espero que as dúvidas sejam respondidas rapidamente para evitar atrasos no meu aprendizado.
 
-## 2. Definir critérios de aceite da história:
+# 2. Definir critérios de aceite da história:
 
 ### Para H1: Tirar Dúvidas e Traduções:
 
@@ -58,7 +58,7 @@
 * As notícias filtradas devem estar de acordo com as preferências do usuário.
 * O usuário deve poder acessar e interagir com as notícias filtradas conforme desejado.
 
-## 3. Definir o escopo inicial do projeto: backlog do produto:
+# 3. Definir o escopo inicial do projeto: backlog do produto:
 
 ID | Descrição da História
 H1 | Tirar Dúvidas e Traduções
