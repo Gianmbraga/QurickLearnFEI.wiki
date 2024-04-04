@@ -239,9 +239,6 @@ O sistema deve ser capaz de lidar com um aumento no número de usuários sem com
 ## Segurança: 
 O QuickLearn deve garantir a segurança dos dados dos usuários, incluindo informações pessoais e histórico de aprendizado. Isso pode ser alcançado por meio de práticas de codificação segura, criptografia de dados, controle de acesso adequado e proteção contra ataques cibernéticos.
 
-## Disponibilidade: 
-O sistema deve estar disponível para os usuários quando necessário, minimizando o tempo de inatividade planejado e não planejado. Isso pode envolver a implementação de redundância de servidores, monitoramento proativo e planos de contingência para lidar com falhas no sistema.
-
 ## Usabilidade: 
 A interface do usuário deve ser intuitiva e fácil de usar, garantindo que os usuários possam navegar pelo aplicativo com facilidade e sem confusão. Isso inclui a consideração de princípios de design de interface do usuário e feedback dos usuários para melhorias contínuas.
 
