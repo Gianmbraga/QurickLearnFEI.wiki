@@ -167,7 +167,7 @@ Dados de Saída: N/A
 
 ![Filtros2](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7e6e54b6-0474-48f6-8094-c9a4689f90c7)
 
-# Caso de Uso: Visualizar Notícias
+## Caso de Uso:
 ### Escolher Língua e Tema das Notícias
 
 * Função: Permitir que os usuários escolham a língua e o tema das notícias que desejam visualizar na aplicação.
