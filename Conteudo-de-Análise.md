@@ -8,4 +8,8 @@
 * Escolher língua e o Tema
 * Receber as notícias filtradas
 
-# Arquitetura da informação
+##  Operações candidatas FINAIS a serviço do projeto.
+* Retornar sugestões de tradução
+* Enviar notificação (para alunos)
+* Filtrar Escolha de Conteúdo
+* Escolher língua e o Tema
