@@ -188,7 +188,7 @@ Dados de Saída: N/A
 
 1. N/A (Não há fluxo secundário identificado para este caso de uso).
 
-### Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário
+### Fornecedor Conteúdo Baseado nas Escolhas do Usuário
 
 * Função: Permitir que o fornecedor insira conteúdo de notícias com base nas escolhas de língua e tema dos usuários.
 * Atores: Fornecedor, Sistema
