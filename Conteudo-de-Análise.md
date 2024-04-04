@@ -13,3 +13,5 @@
 * Enviar notificação (para alunos)
 * Filtrar Escolha de Conteúdo
 * Escolher língua e o Tema
+
+## Técnicas de análise das operações candidatas a serviço
