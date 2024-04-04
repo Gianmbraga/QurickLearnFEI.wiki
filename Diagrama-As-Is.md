@@ -16,7 +16,7 @@
 ## Detalhamento de Tarefas
 
 Tarefa 1 <br>
-Nome: Tirar dúvida sobre uma aula<br>
+Nome: Dúvida sobre o conteúdo de uma aula<br>
 Dados de Entrada: Palavra ou texto com dúvida<br>
 Detalhamento: A aplicação irá traduzira palavra de dúvida ou Enviar notificação de dúvida para o fornecedor<br>
 Dados de Saída: Palavra ou texto com dúvida<br>
