@@ -122,7 +122,7 @@ Dados de Saída: N/A
 
 ## Casos de Uso: 
 
-### 1) Tirar Dúvidas e Traduções
+### 1) Dúvida sobre o conteúdo de uma aula
 
 * Função: Permitir que os usuários tirem dúvidas sobre uma aula ou obtenham traduções de palavras ou frases.
 * Atores: Aluno, Sistema
