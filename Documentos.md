@@ -17,8 +17,11 @@
 | UC3: Receber as notícias filtradas                     | 6                 | 1                 | 2         | 3                    | 12         |
 |                                                        |                   |                   |           |                      | 41         |
 
+***
+
 ## Calculando o valos dos PUCs usando o valor do DA=23
 
 ## Tirar Dúvidas e Traduções
 UC1: ((16 * 1) * 23) / 36 = 10,222...<br>
-UC2: ((16 * 1) * 23) / 36 = 10,222...
+UC2: ((16 * 1) * 23) / 36 = 10,222...<BR>
+TOTAL: ((32 * 1) * 23) / 36 = 20,444...
