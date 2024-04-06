@@ -20,5 +20,5 @@
 ## Calculando o valos dos PUCs usando o valor do DA=23
 
 ## Tirar Dúvidas e Traduções
-UC1: ((16 * 1) * 23) / 36 = 10,222...
+UC1: ((16 * 1) * 23) / 36 = 10,222...<br>
 UC2: ((16 * 1) * 23) / 36 = 10,222...
