@@ -8,6 +8,19 @@
 | UC2: Dúvida sobre conteúdo de aula       | 6                 | 2                 | 2         | 6                    | 16         |
 |                                          |                   |                   |           |                      | 32         |
 
+## UC1
+
+Tipo de integração: Simples, Média, Complexa
+Regras de negócio: Média. 2 a 3 regras
+Entidades: Média, 2 a 3 entidades
+Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar
+
+## UC2:
+
+Regras de negócio: Média. 2 a 3 regras
+Entidades: Média, 2 a 3 entidades
+Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar
+
 ## Explorar Notícias e conteúdo
 
 |                                                        | Tipo de interação | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs |
