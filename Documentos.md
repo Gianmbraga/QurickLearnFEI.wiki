@@ -32,3 +32,14 @@
 * UC3: ((12 * 1) * 23) / 36 = 7,666...<br>
 * TOTAL: ((41 * 1) * 23) / 36 = 26,19444...
 
+# Esforço, prazo e custo
+
+## Para Tirar Dúvidas e Traduções
+* Esforço: 20,444 horas
+* Prazo: 0,851 dias
+* Custo: .431,08
+## Para Explorar Notícias e Conteúdo
+* Esforço: 26,194 horas
+* Prazo: 1,085 dias
+* Custo: .833,58
+
