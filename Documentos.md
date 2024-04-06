@@ -22,9 +22,11 @@
 ## Calculando o valos dos PUCs usando o valor do DA=23
 
 ## Tirar Dúvidas e Traduções
-* UC1: ((16 * 1) * 23) / 36 = 10,222...<br>
-* UC2: ((16 * 1) * 23) / 36 = 10,222...<br>
-* TOTAL: ((32 * 1) * 23) / 36 = 20,444...
+|                                          | Tipo de interação | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | PA | DA | PUC                  |
+|------------------------------------------|-------------------|-------------------|-----------|----------------------|------------|-------------|----|----|----------------------|
+| UC1: Esclarecer dúvida sobre um conteúdo | 6                 | 2                 | 2         | 6                    | 16         | 1           | 16 | 23 | 10,222...            |
+| UC2: Dúvida sobre conteúdo de aula       | 6                 | 2                 | 2         | 6                    | 16         | 1           | 16 | 23 | 10.222...            |
+|                                          |                   |                   |           |                      |            |             |    |    | Total PUC: 20,444... |
 
 ## Explorar Notícias e conteúdo
 |                                                        | Tipo de interação | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | PA | DA | PUC                    |
