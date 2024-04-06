@@ -14,4 +14,4 @@ Aqui ficam os arquivos ainda a serem definidos ou em andamento
 * [📚 Conteúdo de Modelo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Diagrama-As-Is)
 * [💼 Conteúdo de Análise](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conteudo-de-An%C3%A1lise)
 * [🗃️ Conteúdo de VeV](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conte%C3%BAdo-de-V-e-V)
-* [📂 Documentos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Requisitos-n%C3%A3o-funcionais)
+* [📂 Documentos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Documentos)
