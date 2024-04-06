@@ -16,3 +16,5 @@
 | UC2: Fornecer o conteúdo baseado na escolha no usuário | 6                 | 2                 | 2         | 6                    | 16         |
 | UC3: Receber as notícias filtradas                     | 6                 | 1                 | 2         | 3                    | 12         |
 |                                                        |                   |                   |           |                      | 41         |
+
+## Calculando o valos dos PUCs usando o valor do DA=23
