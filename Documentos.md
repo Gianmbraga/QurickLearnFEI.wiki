@@ -10,16 +10,17 @@
 
 ## UC1
 
-Tipo de integração: Simples, Média, Complexa
-Regras de negócio: Média. 2 a 3 regras
-Entidades: Média, 2 a 3 entidades
-Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar
+Tipo de integração: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
+Regras de negócio: Média. 2 a 3 regras<br>
+Entidades: Média, 2 a 3 entidades<br>
+Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar<br>
 
 ## UC2:
 
-Regras de negócio: Média. 2 a 3 regras
-Entidades: Média, 2 a 3 entidades
-Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar
+Tipo de integração: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
+Regras de negócio: Média. 2 a 3 regras<br>
+Entidades: Média, 2 a 3 entidades<br>
+Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar<br>
 
 ## Explorar Notícias e conteúdo
 
