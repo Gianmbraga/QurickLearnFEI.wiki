@@ -27,10 +27,12 @@
 * TOTAL: ((32 * 1) * 23) / 36 = 20,444...
 
 ## Explorar Notícias e conteúdo
-* UC1: ((13 * 1) * 23) / 36 = 8,305...<br>
-* UC2: ((16 * 1) * 23) / 36 = 10,222...<br>
-* UC3: ((12 * 1) * 23) / 36 = 7,666...<br>
-* TOTAL: ((41 * 1) * 23) / 36 = 26,19444...
+|                                                        | Tipo de interação | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | PA | DA | PUC                    |
+|--------------------------------------------------------|-------------------|-------------------|-----------|----------------------|------------|-------------|----|----|------------------------|
+| UC1: Escolher a Língua e o Tema                        | 6                 | 2                 | 2         | 3                    | 13         | 1           | 13 | 23 | 8,305...               |
+| UC2: Fornecer o conteúdo baseado na escolha no usuário | 6                 | 2                 | 2         | 6                    | 16         | 1           | 16 | 23 | 10,222...              |
+| UC3: Receber as notícias filtradas                     | 6                 | 1                 | 2         | 3                    | 12         | 1           | 12 | 23 | 7,666...               |
+|                                                        |                   |                   |           |                      |            |             |    |    | Total PUC: 26,19444... |
 
 # Esforço, prazo e custo: 
 
