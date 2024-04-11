@@ -10,14 +10,17 @@
 
 ## UC1
 
-Tipo de integração: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
-Regras de negócio: Média. 2 a 3 regras<br>
-Entidades: Média, 2 a 3 entidades<br>
-Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar<br>
-
+* Tipo de interação: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica
+- Aqui teremos a interação do usuário com uma interface gráfica para digitar a sua dúvida, a interface por sua vez irá se conectar ao backend com banco de dados por meio de IP para testes, API com interface gráfica para usuários. 
+* Regras de negócio: Média. 2 a 3 regras
+- Aqui teremos 2 regras de negócio, a validação de login do usuário e a interação verificando se todos os dados por meio do JSON foram enviados
+* Entidades: Média, 2 a 3 entidades
+- Teremos 2 entidades, o aluno e o fornecedor do conteúdo
+* Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar
+- Aqui terá 4 tipos de manipulação, será possivel a leitura da dúvida por meio de interface gráfica, excluir a dúvida em caso de erro, criar a dúvida para ser enviada para o fornecedor e atualizar ela com a resposta do fornecedor.
 ## UC2:
 
-Tipo de integração: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
+Tipo de interação: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
 Regras de negócio: Média. 2 a 3 regras<br>
 Entidades: Média, 2 a 3 entidades<br>
 Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar<br>
