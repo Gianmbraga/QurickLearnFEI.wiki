@@ -15,7 +15,7 @@ Aqui teremos a interação do usuário com uma interface gráfica para digitar a
 * Regras de negócio: Média. 2 a 3 regras<br>
 Aqui teremos 2 regras de negócio, a validação de login do usuário e a interação verificando se todos os dados por meio do JSON foram enviados<br><br>
 * Entidades: Média, 2 a 3 entidades<br>
-Teremos 2 entidades, o aluno e o fornecedor do conteúdo<br>
+Teremos 2 entidades, o aluno e o fornecedor do conteúdo<br><br>
 * Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar<br>
 Aqui terá 4 tipos de manipulação, será possivel a leitura da dúvida por meio de interface gráfica, excluir a dúvida em caso de erro, criar a dúvida para ser enviada para o fornecedor e atualizar ela com a resposta do fornecedor.<br><br>
 ## UC2:
