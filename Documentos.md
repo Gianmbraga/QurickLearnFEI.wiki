@@ -38,6 +38,39 @@ Aqui terá 4 tipos de manipulação, será possivel a leitura da dúvida por mei
 | UC3: Receber as notícias filtradas                     | 6                 | 1                 | 2         | 3                    | 12         |
 |                                                        |                   |                   |           |                      | 41         |
 
+## UC1
+
+* Tipo de interação: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
+Aqui teremos a interação do fornecedor com uma interface gráfica escolher a lígua e o tema, a interface por sua vez irá se conectar ao backend com banco de dados por meio de IP para testes, API com interface gráfica para usuários. <br><br>
+* Regras de negócio: Média. 2 a 3 regras<br>
+Aqui teremos 2 regras de negócio, a validação de login do fornecedor e a interação verificando se todos os dados por meio do JSON foram enviados<br><br>
+* Entidades: Média, 2 a 3 entidades<br>
+Teremos 2 entidades, o fornecedor e o alunox<br><br>
+* Tipos de Manipulação: Complexa; atualizar<br>
+Aqui serão mostradas as línguas disponíveis para o usuário, logo sempre que uma língua nova for adicionada será atualizado para o usuaário escolher.<br><br>
+
+## UC2
+
+* Tipo de interação: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
+Aqui teremos a interação do fornecedor com uma interface gráfica escolher a lígua e o tema, a interface por sua vez irá se conectar ao backend com banco de dados por meio de IP para testes, API com interface gráfica para usuários. <br><br>
+* Regras de negócio: Média. 2 a 3 regras<br>
+Aqui teremos 2 regras de negócio, a validação de login do fornecedor e a interação verificando se todos os dados por meio do JSON foram enviados<br><br>
+* Entidades: Média, 2 a 3 entidades<br>
+Teremos 2 entidades, o fornecedor e o aluno<br><br>
+* Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar<br>
+O forncedor ira ler as línguas disponíveis para fornceder conteúdo, assim podendo criar, excluir e atualizar o seu conteúdo.<br><br>
+
+## UC3
+
+* Tipo de interação: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
+Aqui teremos a interação do fornecedor com uma interface gráfica escolher a lígua e o tema, a interface por sua vez irá se conectar ao backend com banco de dados por meio de IP para testes, API com interface gráfica para usuários. <br><br>
+* Regras de negócio: Simples. 1 regra<br>
+Aqui teremos 1 regras de negócio, a validação de login do aluno<br><br>
+* Entidades: Média, 2 a 3 entidades<br>
+Teremos 2 entidades, o fornecedor e o aluno<br><br>
+* Tipos de Manipulação: Complexa; Atualizar<br>
+As notícias serão atualizadas conforme forem publicadas, logo estarão sendo constantemente atualizadas.<br><br>
+
 ***
 
 ## Calculando o valos dos PUCs usando o valor do DA=23
