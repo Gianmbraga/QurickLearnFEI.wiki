@@ -44,3 +44,17 @@
 | Filtrar Escolha de Conteúdo            | Tarefa     |
 | Escolher língua e o Tema               | Entidade   |
 
+
+***
+
+
+## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
+
+| Operação                               | Classificação                                    |
+|----------------------------------------|--------------------------------------------------|
+| Retornar sugestões de tradução         | a) Operação realizada por um serviço.            |
+| Enviar notificação (para alunos)       | a) Operação realizada por um serviço.            |
+| Filtrar Escolha de Conteúdo            | a) Operação realizada por um serviço.            |
+| Filtrar as notícias mais relevantes    | a) Operação realizada por um serviço.            |
+| Escolher língua e o Tema               | b) Operação realizada parcialmente por um serviço. <br> d) Operação realizada parcialmente por uma aplicação legada. |
+| Receber as notícias filtradas          | e) Operação não existente.                      |
