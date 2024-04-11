@@ -20,51 +20,27 @@
 
 ## 1. Operações candidatas a serviços a partir do modelo de processo To Be:
 
-### Retornar sugestões de tradução:
 
-
-| Operação                               | Tipo    |
-|----------------------------------------|---------|
-| Retornar sugestões de tradução         | Tarefa  |
-| Enviar notificação (para alunos)       | Tarefa  |
-| Filtrar Escolha de Conteúdo            | Tarefa  |
-| Filtrar as notícias mais relevantes    | Tarefa  |
+| Operação                               | Tipo       |
+|----------------------------------------|------------|
+| Retornar sugestões de tradução         | Utilitário |
+| Enviar notificação (para alunos)       | Utilitário |
+| Filtrar Escolha de Conteúdo            | Tarefa     |
+| Filtrar as notícias mais relevantes    | Tarefa     |
 
 ## 2. Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso:
 
-| Operação                             | Tipo      |
-|--------------------------------------|-----------|
-| Escolher língua e o Tema             | Entidade  |
-| Receber as notícias filtradas        | Tarefa    |
+| Operação                             | Tipo       |
+|--------------------------------------|------------|
+| Escolher língua e o Tema             | Tarefa     |
+| Receber as notícias filtradas        | Utilitário |
 
 ## 3. Operações candidatas FINAIS a serviço do projeto:
 
-| Operação                               | Tipo     |
-|----------------------------------------|----------|
-| Retornar sugestões de tradução         | Tarefa   |
-| Enviar notificação (para alunos)       | Tarefa   |
-| Filtrar Escolha de Conteúdo            | Tarefa   |
-| Escolher língua e o Tema               | Entidade |
+| Operação                               | Tipo       |
+|----------------------------------------|------------|
+| Retornar sugestões de tradução         | Utilitário |
+| Enviar notificação (para alunos)       | Utilitário |
+| Filtrar Escolha de Conteúdo            | Tarefa     |
+| Escolher língua e o Tema               | Tarefa     |
 
-***
-
-## Agrupamento por Entidades:
-
-**Operações candidatas para Alunos:**
-
-| Operação                               | Tipo    |
-|----------------------------------------|---------|
-| Retornar sugestões de tradução         | Tarefa  |
-| Enviar notificação (para alunos)       | Tarefa  |
-| Filtrar Escolha de Conteúdo            | Tarefa  |
-| Filtrar as notícias mais relevantes    | Tarefa  |
-| Escolher língua e o Tema               | Entidade|
-
-**Operações candidatas para Fornecedores:**
-
-| Operação                               | Tipo     |
-|----------------------------------------|----------|
-| Retornar sugestões de tradução         | Tarefa   |
-| Enviar notificação (para alunos)       | Tarefa   |
-| Filtrar Escolha de Conteúdo            | Tarefa   |
-| Escolher língua e o Tema               | Entidade |
