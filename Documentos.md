@@ -21,7 +21,7 @@ Aqui terá 4 tipos de manipulação, será possivel a leitura da dúvida por mei
 ## UC2:
 
 Tipo de interação: Simples, Média, Complexa; API, TCP/IP, GUI/Interface Gráfica<br>
-Regras de negócio: Média. 2 a 3 regras<br>
+Regras de negócio: Média. 2 a 3 regras<br><br>
 Entidades: Média, 2 a 3 entidades<br>
 Tipos de Manipulação: Simples, Média e complexa; Ler, excluir, criar e atualizar<br>
 
