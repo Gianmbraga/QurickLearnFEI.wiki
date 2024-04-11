@@ -23,7 +23,7 @@
 
 | Operação                               | Tipo       |
 |----------------------------------------|------------|
-| Retornar sugestões de tradução         | Utilitário |
+| Retornar sugestões de tradução         | Tarefa     |
 | Enviar notificação (para alunos)       | Utilitário |
 | Filtrar Escolha de Conteúdo            | Tarefa     |
 | Filtrar as notícias mais relevantes    | Tarefa     |
@@ -32,15 +32,15 @@
 
 | Operação                             | Tipo       |
 |--------------------------------------|------------|
-| Escolher língua e o Tema             | Tarefa     |
-| Receber as notícias filtradas        | Utilitário |
+| Escolher língua e o Tema             | Entidade   |
+| Receber as notícias filtradas        | Tarefa     |
 
 ## 3. Operações candidatas FINAIS a serviço do projeto:
 
 | Operação                               | Tipo       |
 |----------------------------------------|------------|
-| Retornar sugestões de tradução         | Utilitário |
+| Retornar sugestões de tradução         | Tarefa     |
 | Enviar notificação (para alunos)       | Utilitário |
 | Filtrar Escolha de Conteúdo            | Tarefa     |
-| Escolher língua e o Tema               | Tarefa     |
+| Escolher língua e o Tema               | Entidade   |
 
