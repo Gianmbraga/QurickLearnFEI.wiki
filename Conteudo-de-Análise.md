@@ -46,6 +46,10 @@
 | Filtrar Escolha de Conteúdo            | Tarefa   |
 | Escolher língua e o Tema               | Entidade |
 
+***
+
+## Agrupamento por Entidades:
+
 **Operações candidatas para Alunos:**
 
 | Operação                               | Tipo    |
