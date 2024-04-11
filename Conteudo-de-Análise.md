@@ -22,61 +22,29 @@
 
 ### Retornar sugestões de tradução:
 
-* Entidade: Sistema de sugestões de tradução.
-* Tarefa: Processar texto e sugerir traduções relevantes.
-* Utilitários: Algoritmos de processamento de linguagem natural (NLP), dicionários de idiomas, APIs de tradução, banco de dados de traduções anteriores.
 
-### Enviar notificação (para alunos):
-
-* Entidade: Sistema de notificação.
-* Tarefa: Enviar notificações para alunos sobre eventos, atualizações, etc.
-* Utilitários: Sistema de gerenciamento de usuários/alunos, APIs de comunicação (por exemplo, e-mail, mensagens push).
-
-### Filtrar Escolha de Conteúdo:
-
-* Entidade: Sistema de filtragem de conteúdo.
-* Tarefa: Filtrar e apresentar opções de conteúdo relevante para os usuários.
-* Utilitários: Algoritmos de recomendação, banco de dados de conteúdo, perfis de usuário.
-
-### Filtrar as notícias mais relevantes:
-
-* Entidade: Sistema de filtragem de notícias.
-* Tarefa: Identificar e apresentar as notícias mais relevantes para os usuários.
-* Utilitários: Algoritmos de análise de texto, classificação de notícias, fontes de notícias, preferências do usuário.
+| Operação                               | Tipo    |
+|----------------------------------------|---------|
+| Retornar sugestões de tradução         | Tarefa  |
+| Enviar notificação (para alunos)       | Tarefa  |
+| Filtrar Escolha de Conteúdo            | Tarefa  |
+| Filtrar as notícias mais relevantes    | Tarefa  |
 
 ## 2. Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso:
 
-### Escolher língua e o Tema:
-
-* Entidade: Interface de seleção de idioma e tema.
-* Tarefa: Permitir que os usuários escolham o idioma e o tema de interesse.
-* Utilitários: Interface de usuário, banco de dados de idiomas e temas, preferências do usuário.
-
-### Receber as notícias filtradas:
-
-* Entidade: Módulo de recebimento de notícias filtradas.
-* Tarefa: Receber e apresentar as notícias filtradas conforme as preferências do usuário.
-* Utilitários: API de comunicação, interface de usuário, integração com o sistema de filtragem de notícias.
+| Operação                             | Tipo      |
+|--------------------------------------|-----------|
+| Escolher língua e o Tema             | Entidade  |
+| Receber as notícias filtradas        | Tarefa    |
 
 ## 3. Operações candidatas FINAIS a serviço do projeto:
 
-### Retornar sugestões de tradução:
-
-* Entidade: Sistema de sugestões de tradução.
-* Tarefa: Processar texto e sugerir traduções relevantes.
-* Utilitários: Algoritmos de processamento de linguagem natural (NLP), dicionários de idiomas, APIs de tradução, banco de dados de traduções anteriores.
-
-### Enviar notificação (para alunos):
-
-* Entidade: Sistema de notificação.
-* Tarefa: Enviar notificações para alunos sobre eventos, atualizações, etc.
-* Utilitários: Sistema de gerenciamento de usuários/alunos, APIs de comunicação (por exemplo, e-mail, mensagens push), sistema de agendamento.
-
-### Filtrar Escolha de Conteúdo:
-
-* Entidade: Sistema de filtragem de conteúdo.
-* Tarefa: Filtrar e apresentar opções de conteúdo relevante para os usuários.
-* Utilitários: Algoritmos de recomendação, banco de dados de conteúdo, perfis de usuário, feedback do usuário.
+| Operação                               | Tipo     |
+|----------------------------------------|----------|
+| Retornar sugestões de tradução         | Tarefa   |
+| Enviar notificação (para alunos)       | Tarefa   |
+| Filtrar Escolha de Conteúdo            | Tarefa   |
+| Escolher língua e o Tema               | Entidade |
 
 ### Escolher língua e o Tema:
 
