@@ -46,8 +46,21 @@
 | Filtrar Escolha de Conteúdo            | Tarefa   |
 | Escolher língua e o Tema               | Entidade |
 
-### Escolher língua e o Tema:
+**Operações candidatas para Alunos:**
 
-* Entidade: Interface de seleção de idioma e tema.
-* Tarefa: Permitir que os usuários escolham o idioma e o tema de interesse.
-* Utilitários: Interface de usuário, banco de dados de idiomas e temas, preferências do usuário.
+| Operação                               | Tipo    |
+|----------------------------------------|---------|
+| Retornar sugestões de tradução         | Tarefa  |
+| Enviar notificação (para alunos)       | Tarefa  |
+| Filtrar Escolha de Conteúdo            | Tarefa  |
+| Filtrar as notícias mais relevantes    | Tarefa  |
+| Escolher língua e o Tema               | Entidade|
+
+**Operações candidatas para Fornecedores:**
+
+| Operação                               | Tipo     |
+|----------------------------------------|----------|
+| Retornar sugestões de tradução         | Tarefa   |
+| Enviar notificação (para alunos)       | Tarefa   |
+| Filtrar Escolha de Conteúdo            | Tarefa   |
+| Escolher língua e o Tema               | Entidade |
