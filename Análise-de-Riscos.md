@@ -33,7 +33,7 @@
 | RISK5  | Pessoas     | Insatisfação do Cliente com o Produto Final                                               | Média         | Alto    | Alta       |
 | RISK6  | Pessoas     | Baixa Motivação da Equipe                                                                  | Média         | Médio   | Média      |
 | RISK7  | Projeto     | Falhas na Comunicação e Coordenação entre Equipe e Cliente                                 | Média         | Médio   | Média      |
-| RISK8  | Pessoas     | Desistência ou Ausência Repentina de Membros da Equipe                                   | Baixa         | Alto    | Média      |
+| RISK8  | Pessoas     | Falta de clientes dispostos a realizar integração com o projeto                            | Baixa         | Alto    | Média      |
 | RISK9  | Tecnologia  | Escassez de Especialistas em Tecnologias Específicas                                      | Baixa         | Alto    | Média      |
 
 
