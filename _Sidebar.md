@@ -7,6 +7,7 @@
 Aqui ficam os arquivos ainda a serem definidos ou em andamento
 
 [Plano de Projeto: Escopo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Plano-de-Projeto:-Escopo)
+[Análise De Riscos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/An%C3%A1lise-de-Riscos)
 
 ## Definições de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
