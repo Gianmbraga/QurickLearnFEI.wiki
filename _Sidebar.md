@@ -6,7 +6,7 @@
 ### Temporários
 Aqui ficam os arquivos ainda a serem definidos ou em andamento
 
-[Plano de Projeto: Escopo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Plano-de-Projeto:-Escopo)
+[Plano de Projeto: Escopo](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Plano-de-Projeto:-Escopo) <br>
 [Análise De Riscos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/An%C3%A1lise-de-Riscos)
 
 ## Definições de Projeto
