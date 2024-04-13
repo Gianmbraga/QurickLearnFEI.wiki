@@ -24,14 +24,19 @@
 
 * Escassez de Especialistas em Tecnologias Específicas: Probabilidade baixa. Impacto alto. A falta de especialistas em tecnologias específicas pode dificultar a resolução de problemas técnicos complexos e a implementação eficaz de certos recursos, resultando em atrasos e comprometimento da qualidade do produto final.
 
-| Categoria       | Risco                                                                                         | Probabilidade | Impacto | Prioridade |
-|-----------------|-----------------------------------------------------------------------------------------------|---------------|---------|------------|
-| Pessoas         | Baixa Motivação da Equipe                                                                    | Média         | Médio   | Média      |
-| Pessoas         | Desistência ou Ausência Repentina de Membros da Equipe                                       | Baixa         | Alto    | Alta       |
-| Pessoas         | Insatisfação do Cliente com o Produto Final                                                   | Média         | Alto    | Alta       |
-| Projeto         | Mudanças Constantes nos Requisitos                                                            | Alta          | Médio   | Alta       |
-| Projeto         | Estimativa de Recursos e Prazos Subestimada                                                   | Alta          | Alto    | Alta       |
-| Projeto         | Falhas na Comunicação e Coordenação entre Equipe e Cliente                                   | Média         | Médio   | Média      |
-| Tecnologia      | Incompatibilidade entre Plataformas e Tecnologias Utilizadas                                  | Alta          | Médio   | Alta       |
-| Tecnologia      | Falhas de Segurança de Dados                                                                  | Média         | Alto    | Alta       |
-| Tecnologia      | Escassez de Especialistas em Tecnologias Específicas                                          | Baixa         | Alto    | Média      |
+| ID     | Categoria   | Risco                                                                                     | Probabilidade | Impacto | Prioridade |
+|--------|-------------|-------------------------------------------------------------------------------------------|---------------|---------|------------|
+| RISK3  | Projeto     | Estimativa de Recursos e Prazos Subestimada                                               | Alta          | Alto    | Alta 
+|
+| RISK2  | Projeto     | Mudanças Constantes nos Requisitos                                                        | Alta          | Médio   | Alta       |
+| RISK4  | Tecnologia  | Incompatibilidade entre Plataformas e Tecnologias Utilizadas                              | Alta          | Médio   | Alta 
+|
+| RISK5  | Tecnologia  | Falhas de Segurança de Dados                                                              | Média         | Alto    | Alta       |
+| RISK6  | Pessoas     | Insatisfação do Cliente com o Produto Final                                               | Média         | Alto    | Alta       |
+| RISK7  | Pessoas     | Baixa Motivação da Equipe                                                                  | Média         | Médio   | Média
+|
+| RISK8  | Projeto     | Falhas na Comunicação e Coordenação entre Equipe e Cliente                                 | Média         | Médio   | Média 
+|
+| RISK1  | Pessoas     | Desistência ou Ausência Repentina de Membros da Equipe                                   | Baixa         | Alto    | Alta                        |
+| RISK9  | Tecnologia  | Escassez de Especialistas em Tecnologias Específicas                                      | Baixa         | Alto    | Média      |
+    |
