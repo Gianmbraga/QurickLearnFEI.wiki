@@ -26,17 +26,13 @@
 
 | ID     | Categoria   | Risco                                                                                     | Probabilidade | Impacto | Prioridade |
 |--------|-------------|-------------------------------------------------------------------------------------------|---------------|---------|------------|
-| RISK3  | Projeto     | Estimativa de Recursos e Prazos Subestimada                                               | Alta          | Alto    | Alta 
-|
+| RISK3  | Projeto     | Estimativa de Recursos e Prazos Subestimada                                               | Alta          | Alto    | Alta       |
 | RISK2  | Projeto     | Mudanças Constantes nos Requisitos                                                        | Alta          | Médio   | Alta       |
-| RISK4  | Tecnologia  | Incompatibilidade entre Plataformas e Tecnologias Utilizadas                              | Alta          | Médio   | Alta 
-|
+| RISK4  | Tecnologia  | Incompatibilidade entre Plataformas e Tecnologias Utilizadas                              | Alta          | Médio   | Alta       |
 | RISK5  | Tecnologia  | Falhas de Segurança de Dados                                                              | Média         | Alto    | Alta       |
 | RISK6  | Pessoas     | Insatisfação do Cliente com o Produto Final                                               | Média         | Alto    | Alta       |
-| RISK7  | Pessoas     | Baixa Motivação da Equipe                                                                  | Média         | Médio   | Média
-|
-| RISK8  | Projeto     | Falhas na Comunicação e Coordenação entre Equipe e Cliente                                 | Média         | Médio   | Média 
-|
-| RISK1  | Pessoas     | Desistência ou Ausência Repentina de Membros da Equipe                                   | Baixa         | Alto    | Alta                        |
+| RISK7  | Pessoas     | Baixa Motivação da Equipe                                                                  | Média         | Médio   | Média      |
+| RISK8  | Projeto     | Falhas na Comunicação e Coordenação entre Equipe e Cliente                                 | Média         | Médio   | Média      |
+| RISK1  | Pessoas     | Desistência ou Ausência Repentina de Membros da Equipe                                   | Baixa         | Alto    | Alta       |
 | RISK9  | Tecnologia  | Escassez de Especialistas em Tecnologias Específicas                                      | Baixa         | Alto    | Média      |
-    |
+
