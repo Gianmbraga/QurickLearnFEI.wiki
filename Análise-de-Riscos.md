@@ -31,11 +31,12 @@
 | RISK3  | Projeto     | Mudanças Constantes nos Requisitos                                                        | Alta          | Médio   | Alta       |
 | RISK4  | Tecnologia  | Falhas de Segurança de Dados                                                              | Média         | Alto    | Alta       |
 | RISK5  | Pessoas     | Insatisfação do Cliente com o Produto Final                                               | Média         | Alto    | Alta       |
-| RISK6  | Pessoas     | Baixa capacidade de Adaptabilidade de membros da equipe com o projeto                     | Média         | Médio   | Média      |
-| RISK7  | Projeto     | Falhas na Comunicação e Coordenação entre Equipe e Cliente                                 | Média         | Médio   | Média      |
-| RISK9  | Tecnologia  | Falta de experiencia prévia com a utilização de tecnologia específicas no projeto          | Média         | Alto    | Média 
+| RISK6  | Tecnologia  | Falta de experiencia prévia com a utilização de tecnologia específicas no projeto          | Média         | Alto    | Média 
 |
-| RISK8  | Pessoas     | Falta de clientes dispostos a realizar integração com o projeto                            | Baixa         | Alto    | Média           |
+| RISK7  | Pessoas     | Baixa capacidade de Adaptabilidade de membros da equipe com o projeto                     | Média         | Médio   | Média      |
+| RISK8  | Projeto     | Falhas na Comunicação e Coordenação entre Equipe e Cliente                                 | Média         | Médio   | Média      
+|
+| RISK9  | Pessoas     | Falta de clientes dispostos a realizar integração com o projeto                            | Baixa         | Alto    | Média           |
 
 
 # Planos de Mitigação de Riscos
