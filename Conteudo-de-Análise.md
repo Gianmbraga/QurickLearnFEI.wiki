@@ -56,7 +56,7 @@
 | Enviar notificação (para alunos)       | Utilitário |
 | Filtrar Escolha de Conteúdo            | Tarefa     |
 | Escolher língua e o Tema               | Entidade   |
-
+| Autenticação no sistema                | Utilitário |
 
 ***
 
