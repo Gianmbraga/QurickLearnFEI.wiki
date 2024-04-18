@@ -3,8 +3,11 @@
 ### Sobre nós
 * [Sobre](https://github.com/Gianmbraga/QurickLearnFEI/wiki)
 ***
+
 ### Temporários
 Aqui ficam os arquivos ainda a serem definidos ou em andamento
+
+***
 
 ## Definições de Projeto
 * [📜 Apresentação do Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Definicao-de-Projeto)
