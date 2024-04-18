@@ -60,6 +60,27 @@
 
 ***
 
+## Entidades e suas Relações
+
+### Aluno
+
+| Operação                               | Aplicavel? |
+|----------------------------------------|------------|
+| Retornar sugestões de tradução         | não        |
+| Enviar notificação (para alunos)       | não        |
+| Filtrar Escolha de Conteúdo            | não        |
+| Escolher língua e o Tema               | sim        |
+| Autenticação no sistema                | não        |
+
+### Fornecedor
+
+| Operação                               | Aplicavel? |
+|----------------------------------------|------------|
+| Retornar sugestões de tradução         | não        |
+| Enviar notificação (para alunos)       | não        |
+| Filtrar Escolha de Conteúdo            | sim        |
+| Escolher língua e o Tema               | sim        |
+| Autenticação no sistema                | não        |
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
