@@ -11,6 +11,7 @@
 * Exibir a tela de "Configurações e Preferências"
 * Retornar as línguas disponíveis
 * Retornar os temas disponíveis
+* Autenticação no sistema
 
 ##  Operações candidatas FINAIS a serviço do projeto.
 * Retornar sugestões de tradução
@@ -42,6 +43,8 @@
 | Exibir a tela de "Configurações e Preferências" | Tarefa     |
 | Retornar as línguas disponíveis            | Tarefa     |
 | Retornar os temas disponíveis              | Tarefa     |
+| Autenticação no sistema                    | Utilitário |
+
 
 
 ## 3. Operações candidatas FINAIS a serviço do projeto:
