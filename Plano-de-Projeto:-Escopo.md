@@ -60,8 +60,8 @@
 
 | ID | Descrição da História                          | Prioridades |
 |----|-----------------------------------------------|-------------|
-| H1 | Tirar Dúvidas e Traduções                     |             |
-| H2 | Esclarecer Dúvida sobre o Conteúdo            |             |
-| H3 | Escolher Língua e Tema das Notícias           |             |
-| H4 | Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário |             |
-| H5 | Usuário Receber Notícias Filtradas            |             |
+| H1 | Tirar Dúvidas e Traduções                     |    Alta     |
+| H2 | Esclarecer Dúvida sobre o Conteúdo            |    Alta     |
+| H3 | Escolher Língua e Tema das Notícias           |    Alta     |
+| H4 | Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário |  Muito Alta  |
+| H5 | Usuário Receber Notícias Filtradas            |    Média    |
