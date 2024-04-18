@@ -7,6 +7,10 @@
 ## operações candidatas a serviços a partir da análise dos fluxos dos casos de uso
 * Escolher língua e o Tema
 * Receber as notícias filtradas
+* Exibir a tela de dúvidas
+* Exibir a tela de "Configurações e Preferências"
+* Retornar as línguas disponíveis
+* Retornar os temas disponíveis
 
 ##  Operações candidatas FINAIS a serviço do projeto.
 * Retornar sugestões de tradução
@@ -30,10 +34,15 @@
 
 ## 2. Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso:
 
-| Operação                             | Tipo       |
-|--------------------------------------|------------|
-| Escolher língua e o Tema             | Entidade   |
-| Receber as notícias filtradas        | Tarefa     |
+| Operação                                   | Tipo       |
+|--------------------------------------------|------------|
+| Escolher língua e o Tema                   | Entidade   |
+| Receber as notícias filtradas              | Tarefa     |
+| Exibir a tela de dúvidas                   | Tarefa     |
+| Exibir a tela de "Configurações e Preferências" | Tarefa     |
+| Retornar as línguas disponíveis            | Tarefa     |
+| Retornar os temas disponíveis              | Tarefa     |
+
 
 ## 3. Operações candidatas FINAIS a serviço do projeto:
 
