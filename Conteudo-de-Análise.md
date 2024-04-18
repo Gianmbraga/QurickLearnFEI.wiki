@@ -71,3 +71,4 @@
 | Filtrar as notícias mais relevantes    | a) Operação realizada por um serviço.            |
 | Escolher língua e o Tema               | b) Operação realizada parcialmente por um serviço. <br> d) Operação realizada parcialmente por uma aplicação legada. |
 | Receber as notícias filtradas          | e) Operação não existente.                      |
+| Autenticação no sistema                | a) Operação realizada por um serviço.           |
