@@ -136,8 +136,8 @@ As notícias serão atualizadas conforme forem publicadas, logo estarão sendo c
 # Esforço, prazo e custo: 
 
 1. ## Para Tirar Dúvidas e Traduções
-* Esforço: 20,444 horas
-* Prazo: 0,851 dias
+* Esforço: 409 horas
+* Prazo: 17 dias
 * Custo: $1.431,08
 2. ## Para Explorar Notícias e Conteúdo
 * Esforço: 26,194 horas
