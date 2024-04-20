@@ -7,6 +7,8 @@
 ### Temporários
 Aqui ficam os arquivos ainda a serem definidos ou em andamento
 
+[Cronograma Orçamento e Quadro Kanban](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Cronograma-Or%C3%A7amento-e-Quadro-Kanban)
+
 ***
 
 ## Definições de Projeto
