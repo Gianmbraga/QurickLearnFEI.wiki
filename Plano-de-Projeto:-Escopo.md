@@ -135,14 +135,14 @@ Como usuário, quero poder acessar o conteúdo da aplicação mesmo quando estiv
 | H5 | Usuário Receber Notícias Filtradas            |    Média    |
 | H6 | Sistema de Resposta Automática para Dúvidas Simples | Média |
 | H7 | Funcionalidade de Busca de Notícias           |    Média    |
-| H8 | Integração com Vídeos                         |    Média    |
-| H9 | Integração com Redes Sociais                  |    Média    |
-| H10| Integração com Atividades                     |    Média    |
-| H11| Sistema de Avaliação de Notícias              |    Média    |
-| H12| Comentários às Notícias                       |    Média    |
+| H8 | Integração com Vídeos                         |    Alta     |
+| H9 | Integração com Redes Sociais                  |    Alta     |
+| H10| Integração com Atividades                     |    Alta     |
+| H11| Sistema de Avaliação de Notícias              |    Baixa    |
+| H12| Comentários às Notícias                       |    Baixa|
 | H13| Aprimorar Desempenho de Carregamento de Notícias | Média   |
 | H14| Aprimorar Design da Interface                 |    Média    |
 | H15| Funcionalidade de Favoritar Perguntas e Respostas | Média |
-| H16| Sistema de Notificações                       |    Média    |
+| H16| Sistema de Notificações                       |    Baixa    |
 | H17| Implementar Suporte para Múltiplos Dispositivos | Média   |
-| H18| Adicionar Suporte Offline                     |    Média    |
+| H18| Adicionar Suporte Offline                     |    Baixa    |
