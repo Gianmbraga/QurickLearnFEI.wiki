@@ -121,3 +121,28 @@ Como usuário, quero poder acessar o conteúdo da aplicação mesmo quando estiv
 ## Para H18: Adicionar Suporte Offline:
 * Os usuários devem poder acessar o conteúdo da aplicação mesmo quando estiverem offline, sem depender de uma conexão com a internet.
 * O conteúdo offline deve ser previamente baixado e armazenado localmente no dispositivo do usuário para acesso rápido e fácil.
+
+
+***
+# Tabela de Backlog
+
+| ID | Descrição da História                          | Prioridades |
+|----|-----------------------------------------------|-------------|
+| H1 | Tirar Dúvidas e Traduções                     |    Alta     |
+| H2 | Esclarecer Dúvida sobre o Conteúdo            |    Alta     |
+| H3 | Escolher Língua e Tema das Notícias           |    Alta     |
+| H4 | Fornecedor Inserir Conteúdo Baseado nas Escolhas do Usuário |  Muito Alta  |
+| H5 | Usuário Receber Notícias Filtradas            |    Média    |
+| H6 | Sistema de Resposta Automática para Dúvidas Simples | Média |
+| H7 | Funcionalidade de Busca de Notícias           |    Média    |
+| H8 | Integração com Vídeos                         |    Média    |
+| H9 | Integração com Redes Sociais                  |    Média    |
+| H10| Integração com Atividades                     |    Média    |
+| H11| Sistema de Avaliação de Notícias              |    Média    |
+| H12| Comentários às Notícias                       |    Média    |
+| H13| Aprimorar Desempenho de Carregamento de Notícias | Média   |
+| H14| Aprimorar Design da Interface                 |    Média    |
+| H15| Funcionalidade de Favoritar Perguntas e Respostas | Média |
+| H16| Sistema de Notificações                       |    Média    |
+| H17| Implementar Suporte para Múltiplos Dispositivos | Média   |
+| H18| Adicionar Suporte Offline                     |    Média    |
