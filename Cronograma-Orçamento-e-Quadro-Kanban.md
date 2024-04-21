@@ -1,6 +1,6 @@
 ## Cronograma do Projeto
 
-[Cálculo de PUCs](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Documentos)
+[Cálculo de PUCs e PNAs](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Documentos)
 
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/ed594cb7-0764-4024-8590-cb2e14335db3)
 
