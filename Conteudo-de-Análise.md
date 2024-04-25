@@ -43,15 +43,25 @@
 
 ## 2. Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso:
 
-| Operação                                   | Tipo       |
-|--------------------------------------------|------------|
-| Escolher língua e o Tema                   | Entidade   |
-| Receber as notícias filtradas              | Tarefa     |
-| Exibir a tela de dúvidas                   | Tarefa     |
-| Exibir a tela de "Configurações e Preferências" | Tarefa     |
-| Retornar as línguas disponíveis            | Tarefa     |
-| Retornar os temas disponíveis              | Tarefa     |
-| Autenticação no sistema                    | Utilitário |
+| Operação                                         | Tipo       |
+|--------------------------------------------------|------------|
+| Enviar dúvida para tradução                      | Entidade   |
+| Acessar seção "Tirar Dúvidas e traduções"        | Tarefa     |
+| Inserir dúvida                                   | Tarefa     |
+| Envio de dúvida ao fornecedor                    | Tarefa     |
+| Envio de resposta para o aluno                   | Tarefa     |
+| Usuário recebe tradução rápida                   | Tarefa     |
+| Receber as notícias filtradas                    | Tarefa     |
+| Exibir a tela de dúvidas                         | Tarefa     |
+| Exibir a tela de "Configurações e Preferências"  | Tarefa     |
+| Retornar as línguas disponíveis                  | Tarefa     |
+| Retornar os temas disponíveis                    | Tarefa     |
+| Autenticação no sistema                          | Utilitário |
+| Acessar seção "Inserir Conteúdo" ou "Gerenciar Notícias" | Tarefa     |
+| Inserir Conteúdo ou Notícia                      | Entidade   |
+| Registrar conteúdo ou notícia                    | Tarefa     |
+| Acessar seção "Notícias"                         | Tarefa     |
+
 
 
 
