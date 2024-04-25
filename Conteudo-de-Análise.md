@@ -141,12 +141,24 @@
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
-| Operação                               | Classificação                                    |
-|----------------------------------------|--------------------------------------------------|
-| Retornar sugestões de tradução         | a) Operação realizada por um serviço.            |
-| Enviar notificação (para alunos)       | a) Operação realizada por um serviço.            |
-| Filtrar Escolha de Conteúdo            | a) Operação realizada por um serviço.            |
-| Filtrar as notícias mais relevantes    | a) Operação realizada por um serviço.            |
-| Escolher língua e o Tema               | a) Operação realizada por um serviço.            |
-| Receber as notícias filtradas          | e) Operação não existente.                      |
-| Autenticação no sistema                | a) Operação realizada por um serviço.           |
+| Operação                                            | Classificação de Gap           |
+|-----------------------------------------------------|--------------------------------|
+| Retornar sugestões de tradução                      | c) Gap de formato              |
+| Envia notificação sobre dúvida para o fornecedor    | d) Gap de protocolo            |
+| Envia notificação para o aluno                       | d) Gap de protocolo            |
+| Enviar dúvida para tradução                         | d) Gap de protocolo            |
+| Acessar seção "Tirar Dúvidas e traduções"           | a) Gap de lógica               |
+| Inserir dúvida                                       | e) Operação não existente      |
+| Envio de resposta para o aluno                      | d) Gap de protocolo            |
+| Usuário recebe tradução rápida                       | b) Gap de dados                |
+| Receber as notícias filtradas                       | b) Gap de dados                |
+| Exibir a tela de dúvidas                             | a) Gap de lógica               |
+| Exibir a tela de "Configurações e Preferências"      | a) Gap de lógica               |
+| Retornar as línguas disponíveis                      | b) Gap de dados                |
+| Retornar os temas disponíveis                        | b) Gap de dados                |
+| Autenticação no sistema                              | d) Gap de protocolo            |
+| Acessar seção "Inserir Conteúdo" ou "Gerenciar Notícias" | c) Gap de formato         |
+| Inserir Conteúdo ou Notícia                          | e) Operação não existente      |
+| Registrar conteúdo ou notícia                        | e) Operação não existente      |
+| Acessar seção "Notícias"                             | a) Gap de lógica               |
+
