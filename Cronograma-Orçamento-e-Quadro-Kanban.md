@@ -15,6 +15,9 @@
 [Trello](https://trello.com/b/qt7FjlGs/kanban-template)
 
 * Card com etiqueta verde é a História
+### Descrição da História
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/33897b38-7199-4fab-bd95-382d10f78218)
+
 * Card com etiqueta azul é a Task
 
 
