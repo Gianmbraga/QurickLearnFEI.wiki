@@ -105,13 +105,26 @@
 
 ### Fornecedor
 
-| Operação                               | Aplicavel? |
-|----------------------------------------|------------|
-| Retornar sugestões de tradução         | não        |
-| Enviar notificação (para alunos)       | não        |
-| Filtrar Escolha de Conteúdo            | sim        |
-| Escolher língua e o Tema               | sim        |
-| Autenticação no sistema                | não        |
+| Operação                                         | Áplicavel  |
+|--------------------------------------------------|------------|
+| Retornar sugestões de tradução                   | Não        |
+| Envia notificação sobre dúvida para o fornecedor | Não        |
+| Envia notificação para o aluno                   | Não        |
+| Enviar dúvida para tradução                      | Não        |
+| Acessar seção "Tirar Dúvidas e traduções"        | Não        |
+| Inserir dúvida                                   | Não        |
+| Envio de resposta para o aluno                   | Sim        |
+| Usuário recebe tradução rápida                   | Não        |
+| Receber as notícias filtradas                    | Não        |
+| Exibir a tela de dúvidas                         | Não        |
+| Exibir a tela de "Configurações e Preferências"  | Não        |
+| Retornar as línguas disponíveis                  | Não        |
+| Retornar os temas disponíveis                    | Não        |
+| Autenticação no sistema                          | Não        |
+| Acessar seção "Inserir Conteúdo" ou "Gerenciar Notícias" | Sim        |
+| Inserir Conteúdo ou Notícia                      | Sim        |
+| Registrar conteúdo ou notícia                    | Sim        |
+| Acessar seção "Notícias"                         | Sim        |
 
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
