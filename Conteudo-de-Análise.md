@@ -67,13 +67,27 @@
 
 ## 3. Operações candidatas FINAIS a serviço do projeto:
 
-| Operação                               | Tipo       |
-|----------------------------------------|------------|
-| Retornar sugestões de tradução         | Tarefa     |
-| Enviar notificação (para alunos)       | Utilitário |
-| Filtrar Escolha de Conteúdo            | Tarefa     |
-| Escolher língua e o Tema               | Entidade   |
-| Autenticação no sistema                | Utilitário |
+| Operação                                         | Tipo       |
+|--------------------------------------------------|------------|
+| Retornar sugestões de tradução                   | Tarefa     |
+| Envia notificação sobre dúvida para o fornecedor | Utilitário |
+| Envia notificação para o aluno                    | Tarefa     |
+| Enviar dúvida para tradução                      | Entidade   |
+| Acessar seção "Tirar Dúvidas e traduções"        | Tarefa     |
+| Inserir dúvida                                   | Tarefa     |
+| Envio de resposta para o aluno                   | Tarefa     |
+| Usuário recebe tradução rápida                   | Tarefa     |
+| Receber as notícias filtradas                    | Tarefa     |
+| Exibir a tela de dúvidas                         | Tarefa     |
+| Exibir a tela de "Configurações e Preferências"  | Tarefa     |
+| Retornar as línguas disponíveis                  | Tarefa     |
+| Retornar os temas disponíveis                    | Tarefa     |
+| Autenticação no sistema                          | Utilitário |
+| Acessar seção "Inserir Conteúdo" ou "Gerenciar Notícias" | Tarefa     |
+| Inserir Conteúdo ou Notícia                      | Entidade   |
+| Registrar conteúdo ou notícia                    | Tarefa     |
+| Acessar seção "Notícias"                         | Tarefa     |
+
 
 ***
 
