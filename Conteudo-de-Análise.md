@@ -4,13 +4,22 @@
 * Envia notificação para o aluno  
 
 ## operações candidatas a serviços a partir da análise dos fluxos dos casos de uso
-* Escolher língua e o Tema
+* Enviar dúvida para tradução
+* Acessar seção "Tirar Dúvidas e traduções"
+* Inserir dúvida 
+* Envio de dúvida ao fornecedor
+* Envio de resposta para o aluno
+* Usuário recebe tradução rápida
 * Receber as notícias filtradas
 * Exibir a tela de dúvidas
 * Exibir a tela de "Configurações e Preferências"
 * Retornar as línguas disponíveis
 * Retornar os temas disponíveis
 * Autenticação no sistema
+* Acessar seção "Inserir Conteúdo" ou "Gerenciar Notícias"
+* Inserir Conteúdo ou Notícia
+* Registrar conteúdo ou notícia
+* Acessar seção "Notícias" 
 
 ##  Operações candidatas FINAIS a serviço do projeto.
 * Retornar sugestões de tradução
