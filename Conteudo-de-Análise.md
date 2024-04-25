@@ -95,17 +95,30 @@
 
 ### Aluno
 
-| Operação                               | Aplicavel? |
-|----------------------------------------|------------|
-| Retornar sugestões de tradução         | não        |
-| Enviar notificação (para alunos)       | não        |
-| Filtrar Escolha de Conteúdo            | não        |
-| Escolher língua e o Tema               | sim        |
-| Autenticação no sistema                | não        |
+| Operação                                                 | Aplicavel? |
+|----------------------------------------------------------|------------|
+| Retornar sugestões de tradução                           | sim        |
+| Envia notificação sobre dúvida para o fornecedor         | sim        |
+| Envia notificação para o aluno                           | não        |
+| Enviar dúvida para tradução                              | sim        |
+| Acessar seção "Tirar Dúvidas e traduções"                | sim        |
+| Inserir dúvida                                           | sim        |
+| Envio de resposta para o aluno                           | não        |
+| Usuário recebe tradução rápida                           | não        |
+| Receber as notícias filtradas                            | sim        |
+| Exibir a tela de dúvidas                                 | não        |
+| Exibir a tela de "Configurações e Preferências"          | não        |
+| Retornar as línguas disponíveis                          | não        |
+| Retornar os temas disponíveis                            | não        |
+| Autenticação no sistema                                  | sim        |
+| Acessar seção "Inserir Conteúdo" ou "Gerenciar Notícias" | sim        |
+| Inserir Conteúdo ou Notícia                              | não        |
+| Registrar conteúdo ou notícia                            | não        |
+| Acessar seção "Notícias"                                 | sim        |
 
 ### Fornecedor
 
-| Operação                                         | Áplicavel  |
+| Operação                                         | Aplicavel?  |
 |--------------------------------------------------|------------|
 | Retornar sugestões de tradução                   | Não        |
 | Envia notificação sobre dúvida para o fornecedor | Não        |
