@@ -10,7 +10,7 @@
 
 ## Quadro Kanban da primeira sprint
 
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/6c039d4c-66ac-4287-85f5-d06bd22336fe)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/15a8a13b-1cbb-4ec0-a528-e969e622c257)
 
 [Trello](https://trello.com/b/qt7FjlGs/kanban-template)
 
