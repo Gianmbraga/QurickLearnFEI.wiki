@@ -29,10 +29,9 @@
 | Operação                               | Tipo       |
 |----------------------------------------|------------|
 | Retornar sugestões de tradução         | Tarefa     |
-| Enviar notificação (para alunos)       | Utilitário |
-| Filtrar Escolha de Conteúdo            | Tarefa     |
-| Filtrar as notícias mais relevantes    | Tarefa     |
-| Autenticação no sistema                | Utilitário |
+| Envia notificação sobre dúvida para o fornecedor       | Utilitário |
+| Envia notificação para o aluno         | Tarefa     |
+
 
 ## 2. Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso:
 
