@@ -139,6 +139,9 @@
 | Registrar conteúdo ou notícia                    | Sim        |
 | Acessar seção "Notícias"                         | Sim        |
 
+
+## Serviços classificados
+
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
 | Operação                                            | Classificação de Gap           |
