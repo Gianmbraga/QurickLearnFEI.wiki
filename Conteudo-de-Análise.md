@@ -140,36 +140,6 @@
 | Acessar seção "Notícias"                         | Sim        |
 
 
-## Serviços classificados
-
-### Tirar Dúvidas e Traduções
-
-* Retornar sugestões de tradução
-* Envia notificação sobre dúvida para o fornecedor
-* Envia notificação para o aluno 
-* Enviar dúvida para tradução 
-* Acessar seção "Tirar Dúvidas e traduções"
-* Inserir dúvida 
-* Envio de resposta para o aluno 
-* Usuário recebe tradução rápida
-* Exibir a tela de dúvidas  
-
-### escolher língua e o tema
-
-* Receber as notícias filtradas
-* Exibir a tela de "Configurações e Preferências" 
-* Retornar as línguas disponíveis  
-* Retornar os temas disponíveis
-* Acessar seção "Inserir Conteúdo" ou "Gerenciar Notícias"
-* Inserir Conteúdo ou Notícia
-* Registrar conteúdo ou notícia  
-* Acessar seção "Notícias"  
-
-### Autenticação
-
-* Autenticação no sistema 
-
-
 ## Análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados
 
 | Operação                                            | Classificação de Gap           |
