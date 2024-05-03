@@ -98,3 +98,15 @@
 * Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar as atividades que envolvam idiomas a qualquer momento.
 * Tempo de Resposta: Assegurar que o tempo de resposta para interações de aprendizado seja inferior a 1 segundo para proporcionar uma experiência fluida e imersiva.
 * Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao aprendizado de idiomas, como dificuldades técnicas ou dúvidas sobre o conteúdo.
+
+## Serviço Notificação
+### Políticas:
+
+* Segurança: Garantir que as notificações sejam enviadas apenas para os usuários autorizados e que os dados relacionados às notificações sejam protegidos contra acesso não autorizado.
+* Escalabilidade: Garantir que o sistema possa lidar com um grande volume de notificações sem comprometer o desempenho ou a disponibilidade do serviço.
+* Compatibilidade: Assegurar que as notificações sejam compatíveis com uma variedade de dispositivos e sistemas operacionais para alcançar todos os usuários relevantes.
+### SLAs:
+
+* Disponibilidade: Garantir 99,5% de disponibilidade para que as notificações sejam entregues de forma confiável e oportuna.
+* Tempo de Resposta: Assegurar que as notificações sejam entregues dentro de 10 segundos após serem acionadas pelo sistema.
+* Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao envio ou recebimento de notificações.
