@@ -18,4 +18,5 @@ Aqui ficam os arquivos ainda a serem definidos ou em andamento
 * [💼 Conteúdo de Análise](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Conteudo-de-An%C3%A1lise)
 * [💼 Análise de Riscos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/An%C3%A1lise-de-Riscos)
 * [🗃️ Escopo de Projeto](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Plano-de-Projeto:-Escopo)
+* [🎨 Fase de Design](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Fase-Design)
 * [📂 Documentos](https://github.com/Gianmbraga/QurickLearnFEI/wiki/Documentos)
