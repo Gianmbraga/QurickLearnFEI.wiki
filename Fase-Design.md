@@ -16,3 +16,8 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/4192fa58-89b9-4f62-b9b0-de3996ef1c57)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/337ead8c-a9a3-4f28-a48a-4d2851837d55)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/d16e8e4f-9e9d-4c0a-8dee-30065ba761e0)
+
+# Diagrama de classe
+
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/f14e34b8-e0bd-425e-9009-b5de11278aed)
+
