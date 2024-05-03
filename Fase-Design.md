@@ -76,3 +76,15 @@
 * Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar as notícias a qualquer momento.
 * Tempo de Resposta: Assegurar que as notícias sejam publicadas dentro de 30 minutos após serem recebidas da fonte confiável.
 * Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao acesso ou visualização das notícias.
+
+## Serviço Conteúdo
+### Políticas:
+
+* Segurança: Proteger a integridade do conteúdo disponibilizado aos usuários e garantir que apenas materiais educacionais relevantes sejam fornecidos.
+* Usabilidade: Oferecer uma interface amigável que permita aos usuários navegar facilmente pelo conteúdo e encontrar o que estão procurando.
+* Localização e Internacionalização: Garantir que o conteúdo seja adaptado para diferentes idiomas e culturas, proporcionando uma experiência de aprendizado inclusiva.
+### SLAs:
+
+* Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar o conteúdo educacional quando precisarem.
+* Tempo de Resposta: Assegurar que o tempo de carregamento do conteúdo seja inferior a 2 segundos para proporcionar uma experiência de usuário rápida e eficiente.
+* Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao acesso ou utilização do conteúdo educacional.
