@@ -8,9 +8,9 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/9d1b42b4-31e5-4629-88c1-87e3af245681)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/4c30e02b-bf07-4fd5-ba61-7b10fec19214)
 
+***
 
-
-# Mensagens e Interfaces dos ServiçosAutenticação
+# Mensagens e Interfaces dos Serviços
 
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/88dd1fca-96af-4c61-96aa-9dbbaa9bb238)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/88aa32e5-ee86-474d-b71f-03d75350b7fe)
@@ -20,6 +20,7 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/41318ad5-e5dd-437f-ab70-6f7f053eb3f1)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/b0c38046-1955-448c-bfb8-60a28decd3f6)
 
+***
 
 # Diagrama de classe
 
@@ -36,7 +37,7 @@
 
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/ea4e2409-1f7d-4b82-889d-a0281b2a2574)
 
-
+***
 
 # Políticas e SLA's
 
