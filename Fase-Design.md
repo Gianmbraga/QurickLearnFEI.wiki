@@ -6,6 +6,8 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7675278a-52f7-4057-9866-3c3bff764a9b)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/f1753c99-d502-433c-9327-99a63eb68a65)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/9d1b42b4-31e5-4629-88c1-87e3af245681)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/4c30e02b-bf07-4fd5-ba61-7b10fec19214)
+
 
 
 # Mensagens e Interfaces dos ServiçosAutenticação
@@ -16,6 +18,8 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/4192fa58-89b9-4f62-b9b0-de3996ef1c57)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/337ead8c-a9a3-4f28-a48a-4d2851837d55)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/41318ad5-e5dd-437f-ab70-6f7f053eb3f1)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/b0c38046-1955-448c-bfb8-60a28decd3f6)
+
 
 # Diagrama de classe
 
