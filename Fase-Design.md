@@ -40,13 +40,14 @@
 
 # Políticas e SLA's
 
-## Políticas:
+## Serviço Dúvidas
+### Políticas:
 
 * Segurança: Garantir a integridade das informações trocadas entre usuários e moderadores, com medidas como criptografia de ponta a ponta.
 * Usabilidade: Priorizar uma interface intuitiva que permita aos usuários fazer perguntas de forma clara e receber respostas de forma rápida e precisa.
 * Escalabilidade: Garantir que o sistema possa lidar com um aumento no número de perguntas sem comprometer o tempo de resposta.
 
-## SLAs:
+### SLAs:
 
 * Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar o serviço sempre que precisarem de esclarecimentos.
 * Tempo de Resposta: Assegurar um tempo de resposta máximo de 1 minuto para que os usuários recebam respostas às suas dúvidas de forma rápida.
