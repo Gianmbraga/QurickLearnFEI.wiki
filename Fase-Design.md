@@ -99,6 +99,18 @@
 * Tempo de Resposta: Assegurar que o tempo de resposta para interações de aprendizado seja inferior a 1 segundo para proporcionar uma experiência fluida e imersiva.
 * Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao aprendizado de idiomas, como dificuldades técnicas ou dúvidas sobre o conteúdo.
 
+## Serviço Autenticação
+### Políticas:
+
+* Segurança: Implementar medidas robustas de segurança, incluindo criptografia de dados, autenticação multifatorial e controle de acesso rigoroso para proteger a integridade e a privacidade das informações dos usuários.
+* Escalabilidade: Desenvolver uma arquitetura escalável que possa lidar com um aumento no número de usuários sem comprometer o desempenho ou a disponibilidade do serviço.
+* Manutenibilidade: Projetar e documentar o código-fonte de forma clara e organizada, facilitando futuras atualizações, correções de bugs e extensões do sistema.
+### SLAs:
+
+* Disponibilidade: Garantir 99,5% de disponibilidade do serviço, permitindo que os usuários acessem o sistema sempre que necessário, sem interrupções significativas.
+* Tempo de Resposta: Comprometer-se a autenticar os dados do usuário dentro de 300 milissegundos para garantir uma resposta rápida durante o processo de login.
+* Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados à autenticação, com uma janela de resolução de problemas de até 2 horas para questões críticas.
+
 ## Serviço Notificação
 ### Políticas:
 
