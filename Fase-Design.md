@@ -36,3 +36,18 @@
 
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/ea4e2409-1f7d-4b82-889d-a0281b2a2574)
 
+
+
+# Políticas e SLA's
+
+## Políticas:
+
+* Segurança: Garantir a integridade das informações trocadas entre usuários e moderadores, com medidas como criptografia de ponta a ponta.
+* Usabilidade: Priorizar uma interface intuitiva que permita aos usuários fazer perguntas de forma clara e receber respostas de forma rápida e precisa.
+* Escalabilidade: Garantir que o sistema possa lidar com um aumento no número de perguntas sem comprometer o tempo de resposta.
+
+## SLAs:
+
+* Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar o serviço sempre que precisarem de esclarecimentos.
+* Tempo de Resposta: Assegurar um tempo de resposta máximo de 1 minuto para que os usuários recebam respostas às suas dúvidas de forma rápida.
+* Suporte: Oferecer suporte técnico disponível 24/7 para garantir que os problemas dos usuários sejam resolvidos rapidamente.
