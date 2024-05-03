@@ -22,7 +22,7 @@
 
 ***
 
-# Diagrama de classe
+# Diagramas UML (classe) dos serviços
 
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/f14e34b8-e0bd-425e-9009-b5de11278aed)
 
