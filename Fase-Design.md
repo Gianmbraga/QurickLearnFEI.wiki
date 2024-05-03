@@ -53,3 +53,15 @@
 * Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar o serviço sempre que precisarem de esclarecimentos.
 * Tempo de Resposta: Assegurar um tempo de resposta máximo de 1 minuto para que os usuários recebam respostas às suas dúvidas de forma rápida.
 * Suporte: Oferecer suporte técnico disponível 24/7 para garantir que os problemas dos usuários sejam resolvidos rapidamente.
+
+## Serviço Resposta de Dúvidas
+### Políticas:
+
+* Segurança: Garantir a integridade das informações trocadas entre usuários e moderadores, com medidas como criptografia de ponta a ponta.
+* Escalabilidade: Garantir que o sistema possa lidar com um grande volume de perguntas e respostas sem comprometer o tempo de resposta.
+* Manutenibilidade: Manter um banco de dados bem estruturado e documentado para facilitar a gestão e atualização das respostas ao longo do tempo.
+### SLAs:
+
+* Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar as respostas sempre que necessário.
+* Tempo de Resposta: Comprometer-se a fornecer respostas para novas perguntas dentro de 2 horas após a sua submissão.
+* Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao serviço de respostas de dúvidas.
