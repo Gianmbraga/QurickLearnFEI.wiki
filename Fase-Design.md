@@ -1,13 +1,14 @@
 # Mensagens dos serviços
 
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/360645ef-164d-4c5e-b89f-266ae8647629)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/a7d81a34-6cd5-4038-8f1a-cc30cbddbb15)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/4342540c-7ad2-4ce7-a507-0c9029c24945)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7f13ba9b-f96a-495d-bfd8-1cdb9832f8e7)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/01c95576-89d2-413a-82b9-600197e20807)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/46d96d82-0041-4d72-96f3-3378c590de07)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/82c8177b-2439-407e-9b52-fb8d5a3701c8)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/5990a43e-12c9-4b49-a8c7-746b159d40f7)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/4c95888d-883d-4e45-9172-8231bae1dca3)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7675278a-52f7-4057-9866-3c3bff764a9b)
+
 
 # Mensagens e Interfaces dos Serviços
 
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/88dd1fca-96af-4c61-96aa-9dbbaa9bb238)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/88aa32e5-ee86-474d-b71f-03d75350b7fe)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/33f8fba7-3777-423f-8e50-b4fa8c576205)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/2f09c4d4-747d-4cc8-9ad5-8f0c39bba1da)
