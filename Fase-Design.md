@@ -65,3 +65,14 @@
 * Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar as respostas sempre que necessário.
 * Tempo de Resposta: Comprometer-se a fornecer respostas para novas perguntas dentro de 2 horas após a sua submissão.
 * Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao serviço de respostas de dúvidas.
+
+## Serviço Notícias
+### Políticas:
+
+* Usabilidade: Fornecer uma interface intuitiva para que os usuários possam acessar facilmente as notícias e filtrar por tópicos de interesse.
+* Compatibilidade: Assegurar que o serviço seja compatível com uma variedade de dispositivos e navegadores para alcançar o máximo de usuários possível.
+### SLAs:
+
+* Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar as notícias a qualquer momento.
+* Tempo de Resposta: Assegurar que as notícias sejam publicadas dentro de 30 minutos após serem recebidas da fonte confiável.
+* Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao acesso ou visualização das notícias.
