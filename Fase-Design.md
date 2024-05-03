@@ -88,3 +88,13 @@
 * Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar o conteúdo educacional quando precisarem.
 * Tempo de Resposta: Assegurar que o tempo de carregamento do conteúdo seja inferior a 2 segundos para proporcionar uma experiência de usuário rápida e eficiente.
 * Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao acesso ou utilização do conteúdo educacional.
+
+## Serviço Linguagem
+### Políticas:
+
+* Localização e Internacionalização: Adaptar o conteúdo e as atividades de aprendizado para diferentes idiomas e culturas, proporcionando uma experiência personalizada para cada usuário.
+### SLAs:
+
+* Disponibilidade: Garantir 99,5% de disponibilidade para que os usuários possam acessar as atividades que envolvam idiomas a qualquer momento.
+* Tempo de Resposta: Assegurar que o tempo de resposta para interações de aprendizado seja inferior a 1 segundo para proporcionar uma experiência fluida e imersiva.
+* Suporte: Oferecer suporte técnico disponível 24/7 para resolver problemas relacionados ao aprendizado de idiomas, como dificuldades técnicas ou dúvidas sobre o conteúdo.
