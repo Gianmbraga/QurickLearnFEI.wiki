@@ -34,7 +34,7 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/32b21c95-f409-4db9-99b2-be9280ccd543)
 
 
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/ea4e2409-1f7d-4b82-889d-a0281b2a2574)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/83eb8e58-e2cd-45af-8440-6c0d71615e97)
 
 ***
 
