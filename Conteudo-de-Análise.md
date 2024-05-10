@@ -93,7 +93,9 @@
 
 ## Serviços
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/97b73a97-fe7b-43ad-a76d-1ba0071c6b8d)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/324f3516-6a2e-4500-89f5-fa7042edf3cf)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/9b75eeb5-edc4-41aa-805b-303f32394618)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/e73ab8bc-7b85-43be-afb2-29ad0a47ed83)
+
 
 
 ## Entidades e suas Relações
