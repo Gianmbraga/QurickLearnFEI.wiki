@@ -92,9 +92,14 @@
 ***
 
 ## Serviços
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/97b73a97-fe7b-43ad-a76d-1ba0071c6b8d)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/9b75eeb5-edc4-41aa-805b-303f32394618)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/e73ab8bc-7b85-43be-afb2-29ad0a47ed83)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/c63c47a1-2a83-40a8-8db3-703b08b97bf4)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/e9f7f064-5c9a-45da-90b9-b1d4c7b216be)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/c313d02b-7169-4d62-a942-a7ec8b9eb9b4)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/a4862b2c-7e73-426e-836e-cdebb75024c0)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/5297eb9d-6149-4b38-b48f-25b3dea7aa3c)
+
 
 
 
