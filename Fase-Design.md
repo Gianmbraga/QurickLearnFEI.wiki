@@ -10,10 +10,11 @@
 
 # Mensagens e Interfaces dos Serviços
 
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/471b8aad-5b9f-4150-a1c2-d5ed48cfd5fa)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/a979c498-2b07-4d2b-bda9-c5974574210a)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/bdad52b2-b21a-455d-b387-2ed908d93265)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/c172dfbd-d946-4e5e-bb22-de25367b80e7)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/0fdbd4fe-fa44-43fa-8973-93da05d1af6d)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7a36740c-0f83-4d6f-99b2-f102909ef510)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/5ebc8816-c3da-451c-bece-e88819604a83)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/03d1f01e-1d61-4107-8f64-bc179bdc071c)
+
 
 
 ***
