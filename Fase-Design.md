@@ -20,19 +20,8 @@
 ***
 
 # Diagramas UML (classe) dos serviços
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/275acdf8-6429-4303-8b41-f6bdc4bc2dc3)
 
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/f14e34b8-e0bd-425e-9009-b5de11278aed)
-
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/29843d3c-6880-447a-b949-f552dc5d8d58)
-
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/bb726e93-e3db-4778-8213-69fb1a6e287d)
-
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/1ace4ef5-a48f-4e38-8a18-39248e3eefa1)
-
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/32b21c95-f409-4db9-99b2-be9280ccd543)
-
-
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/83eb8e58-e2cd-45af-8440-6c0d71615e97)
 
 ***
 
