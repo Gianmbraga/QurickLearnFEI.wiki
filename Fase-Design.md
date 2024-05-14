@@ -62,7 +62,6 @@
 ## Serviço Notícias
 ### Políticas:
 
-* Usabilidade: Fornecer uma interface intuitiva para que os usuários possam acessar facilmente as notícias e filtrar por tópicos de interesse.
 * Compatibilidade: Assegurar que o serviço seja compatível com uma variedade de dispositivos e navegadores para alcançar o máximo de usuários possível.
 ### SLAs:
 
@@ -74,7 +73,6 @@
 ### Políticas:
 
 * Segurança: Proteger a integridade do conteúdo disponibilizado aos usuários e garantir que apenas materiais educacionais relevantes sejam fornecidos.
-* Usabilidade: Oferecer uma interface amigável que permita aos usuários navegar facilmente pelo conteúdo e encontrar o que estão procurando.
 * Localização e Internacionalização: Garantir que o conteúdo seja adaptado para diferentes idiomas e culturas, proporcionando uma experiência de aprendizado inclusiva.
 ### SLAs:
 
