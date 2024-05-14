@@ -28,6 +28,9 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/973d5c4c-9534-46fd-b993-b1680f49d780)
 ## Conteúdo
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/24df2f4b-79dd-46f8-be7e-7c5f11fefb05)
+## Autenticação
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/bf4c7f31-cd00-463f-aac2-cbb241eec8de)
+
 
 
 
