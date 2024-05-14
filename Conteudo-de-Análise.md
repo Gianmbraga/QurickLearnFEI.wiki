@@ -98,7 +98,7 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/992c4caf-befd-4d1c-9969-df36c90254ca)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/c037d60b-1da1-4da5-a909-db8193a9b76b)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/00c6314e-4e48-443b-8d0b-ac35a0a17000)
-![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/7715f0e9-6f4c-41a2-8eb0-807880c9bcce)
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/34269cac-1070-443b-8a6b-7585907383c6)
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/125613344/b6103eae-9a62-427d-9c98-376236a79249)
 
 
