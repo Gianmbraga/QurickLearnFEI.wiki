@@ -33,6 +33,10 @@
 ## Aluno
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/14e442f2-179f-4d34-9503-884381a38b9e)
 
+## Professor
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/f3071627-6e9e-46d4-84d6-716742d98ab1)
+## Linguagem
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/9aad02bb-50ba-4093-b229-6c7d69584623)
 
 
 
