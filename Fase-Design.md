@@ -30,6 +30,9 @@
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/24df2f4b-79dd-46f8-be7e-7c5f11fefb05)
 ## Autenticação
 ![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/bf4c7f31-cd00-463f-aac2-cbb241eec8de)
+## Aluno
+![image](https://github.com/Gianmbraga/QurickLearnFEI/assets/90625980/14e442f2-179f-4d34-9503-884381a38b9e)
+
 
 
 
