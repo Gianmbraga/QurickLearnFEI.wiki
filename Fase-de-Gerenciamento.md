@@ -20,10 +20,20 @@
 ## Incidentes
 
 ### Vazão de eventos de resposta (entrada e saída de dados)
-* Acima de 50.0000 RPS, enviar uma mensagem ao time de plantão
+* Acima de 50.0000 RPS o tempo de resposta do serviço aumenta consideravelmente.
 
 ### Tempo de resposta das resposta de dúvidas entre cliente e servidor
-* Em caso do tempo ser maior ou igual a 300ms, enviar uma mensagem ao time de plantão
+* O tempo de resposta sobe para 300ms quando a vazão está acima de 50.000 RPS
 
 ### Quantidade de armazenamento de disco do banco de dados
-* Capacidade atingida em 90% de armazenamento total, enviar uma mensagem ao time de plantão
+* Capacidade atingida em 90% de armazenamento total gera lentidão ou falta de resposta do banco de dados
+
+## Ação Corretiva
+### Vazão de eventos de resposta (entrada e saída de dados)
+* Aumentar a escalabilidade do serviço através de mais máquinas virtual
+
+### Tempo de resposta das resposta de dúvidas entre cliente e servidor
+* Diminuir a vazão escalando o serviço
+
+### Quantidade de armazenamento de disco do banco de dados
+* Aumentar a capaidade de memória de disco no banco de dados
