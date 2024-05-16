@@ -40,18 +40,18 @@
 
 ## Métricas de negócio
 
-1. Taxa de Retenção de Usuários
+### 1. Taxa de Retenção de Usuários
 * Definição: A porcentagem de usuários que continuam a usar a plataforma após um determinado período (por exemplo, 1 mês, 3 meses, 6 meses).
 * Importância: Indica a satisfação e o engajamento dos usuários com a plataforma.
-2. Taxa de Conclusão de Cursos
+### 2. Taxa de Conclusão de Cursos
 * Definição: A porcentagem de usuários que completam os cursos ou módulos de aprendizado oferecidos.
 * Importância: Mede a eficácia do conteúdo e a motivação dos usuários para concluir o aprendizado.
-3. Taxa de Conversão
+### 3. Taxa de Conversão
 * Definição: A porcentagem de visitantes do site ou app que se inscrevem e se tornam usuários ativos.
 * Importância: Avalia a eficácia do funil de aquisição de usuários.
-4. Progresso de Aprendizado
+### 4. Progresso de Aprendizado
 * Definição: Medição do progresso dos usuários em termos de habilidades linguísticas adquiridas, níveis completados e objetivos alcançados.
 * Importância: Avalia a eficácia da plataforma em ajudar os usuários a alcançar seus objetivos de aprendizado de idiomas.
-5. Feedback dos Usuários
+### 5. Feedback dos Usuários
 * Definição: Coleta e análise de comentários, avaliações e feedback dos usuários.
 * Importância: Oferece insights qualitativos sobre a satisfação, pontos fortes e áreas a melhorar.
