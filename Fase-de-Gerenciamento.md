@@ -9,10 +9,21 @@
 
 ## Alertas
 ### Vazão de eventos de resposta (entrada e saída de dados)
-* Acima de 50.0000 RPS, enviar uma mensagem ao time de plantão
+* Acima de 30.0000 RPS, enviar uma mensagem ao time de plantão
 
 ### Tempo de resposta das resposta de dúvidas entre cliente e servidor
 * Em caso do tempo ser maior ou igual a 120ms, enviar uma mensagem ao time de plantão
 
 ### Quantidade de armazenamento de disco do banco de dados
 * Capacidade atingida em 70% de armazenamento total, enviar uma mensagem ao time de plantão
+
+## Incidentes
+
+### Vazão de eventos de resposta (entrada e saída de dados)
+* Acima de 50.0000 RPS, enviar uma mensagem ao time de plantão
+
+### Tempo de resposta das resposta de dúvidas entre cliente e servidor
+* Em caso do tempo ser maior ou igual a 300ms, enviar uma mensagem ao time de plantão
+
+### Quantidade de armazenamento de disco do banco de dados
+* Capacidade atingida em 90% de armazenamento total, enviar uma mensagem ao time de plantão
