@@ -37,3 +37,6 @@
 
 ### Quantidade de armazenamento de disco do banco de dados
 * Aumentar a capaidade de memória de disco no banco de dados
+
+## métricas de negócio
+
