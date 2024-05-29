@@ -51,7 +51,6 @@
 ### Políticas:
 
 * Segurança: Garantir a integridade das informações trocadas entre usuários e moderadores, com medidas como criptografia de ponta a ponta.
-* Usabilidade: Priorizar uma interface intuitiva que permita aos usuários fazer perguntas de forma clara e receber respostas de forma rápida e precisa.
 * Escalabilidade: Garantir que o sistema possa lidar com um aumento no número de perguntas sem comprometer o tempo de resposta.
 
 ### SLAs:
